@@ -1,0 +1,336 @@
+---
+title: "Workshop Exercise: Grouping, Summarizing and Plotting"
+author: "Mary Mbiti"
+---
+
+# 1. Data Preparation
+
+## 1.1. Load Packages
+
+To get started, **load in the needed packages**: pandas, numpy, plotly express.
+
+```{python}
+# Your code here
+import pandas as pd
+```
+
+```{python}
+
+```
+
+## 1.2. Import Data
+
+Download the `india_tuberculosis.csv` file from the course portal and save it in your `data` folder.
+
+```{python}
+india_tuberculosis=pd.read_csv(r"C:\Users\USER\Downloads\Graph_Courses01\week_08_workshop\data\india_tuberculosis.csv")
+india_tuberculosis
+```
+
+```{python}
+india_tuberculosis.to_csv("india_tuberculosis_output.csv", index=False)
+```
+
+Now, **read in the `india_tuberculosis` dataset into Python from your data folder** into a DataFrame called `tb`. The DataFrame you import should have 880 rows and 21 columns. Remember to use relative paths to allow your script to use project-relative paths.
+
+```{python}
+# Import the CSV file
+# Your code here
+tb = ...
+```
+
+Run the following line of code to convert all column names to lowercase and replace spaces with underscores:
+
+```{python}
+tb=india_tuberculosis
+tb.columns = tb.columns.str.lower().str.replace(' ', '_')
+tb.head()
+```
+
+## 1.3. Calculate Total Cost
+
+Each patient record notes the location and cost of up to three visits. Add together these costs (`first_visit_cost`, `second_visit_cost`, and `third_visit_cost`) to create a `total_cost` variable.
+
+```{python}
+# Calculate total cost
+tb['total_cost'] =tb ["first_visit_cost" ]+tb["second_visit_cost"]+ tb["third_visit_cost"]
+```
+
+
+```{python}
+tb[["first_visit_cost", "second_visit_cost", "third_visit_cost", "total_cost"]].head()
+```
+# 2. Investigating Healthcare Costs by Education Level
+
+## 2.1. Table of Costs by Education Level
+
+Let's compare the cost of treatment across different education levels using a summary table. Use pandas methods to group by `education level` and create a summary table with two variables:
+
+- The number of patients in each `education level`
+- The mean total cost for each `education level`
+
+Store the resulting DataFrame as an object called `edu_cost_table`.
+
+Reminder: in the prework you used this pattern to summarize grouped data. This time, use `count` and `mean` as the summary functions:
+
+```{python}
+# | eval: false
+edu_cost_table = (
+    tb.groupby("education")
+    .agg(
+        number_of_patients=("total_cost", "size"),
+        mean_total_cost=("total_cost", "mean")
+    )
+    .reset_index()
+)
+
+edu_cost_table
+```
+
+```{python}
+edu_cost_table = (
+    tb.groupby("education")
+    .agg(
+        number_of_patients=("total_cost", "size"),
+        mean_total_cost=("total_cost", "mean")
+    )
+    .reset_index()
+)
+
+edu_cost_table
+```
+
+```{python}
+# Create summary table
+edu_cost_table = ...
+```
+
+Reorder the rows of the summary table to go from highest to lowest mean cost. You can use the `sort_values()` method to do this.
+
+```{python}
+# Reorder summary table
+# | eval: false
+edu_cost_table = edu_cost_table.sort_values("mean_total_cost", ascending=False)
+edu_cost_table
+```
+
+Which `education level` has the highest mean total cost of treatment?
+
+YOUR ANSWER HERE
+Graduate
+
+Below, we will visualize the data with a plot to see if there is a relationship between education level and healthcare costs.
+
+## 2.2. Visualize Costs by Education Level
+
+Using `plotly.express` and the costs summary table you created earlier, create a bar plot of mean costs by education level.
+
+```{python}
+# Your code here
+import plotly.express as px
+
+fig = px.bar(
+    edu_cost_table,
+    x="education",
+    y="mean_total_cost",
+    title="Mean Healthcare Costs by Education Level",
+    labels={
+        "education": "Education Level",
+        "mean_total_cost": "Mean Healthcare Cost"
+    },
+    text="mean_total_cost"
+)
+
+fig.show()
+```
+
+Write a short interpretation of the plot.
+The chart shows differences in mean healthcare costs across education levels. Graduates have the highest average treatment costs, while patients with primary or no formal education have the lowest.
+# 3. Investigating Healthcare Costs by Age Group
+
+## 3.1. Create an `age_group` Variable
+
+The `age` variable records the age of each patient in years. We want to classify the patients into four approximately equally-sized age groups for further analysis.
+
+First, run the code below to determine the quantiles of the `age` variable to decide the cutoffs for each age group:
+
+```{python}
+# Determine quantiles of age
+tb["age"].describe()
+```
+
+```{python}
+tb["age_group"] = ""
+tb.loc[tb["age"] <= 37, "age_group"] = "18-37"
+tb.loc[(tb["age"] > 37) & (tb["age"] <= 48), "age_group"] = "38-48"
+tb.loc[(tb["age"] > 48) & (tb["age"] <= 58), "age_group"] = "49-58"
+tb.loc[tb["age"] > 58, "age_group"] = "59-88"
+tb["age_group"].value_counts()
+```
+
+
+Based on the quantile markers (min, 25%, 50%, 75%, max), we can note the following four age groups with approximately equal numbers of patients:
+
+- 18-36
+- 37-47
+- 48-57
+- 58+
+
+Use a custom function called `assign_age_group()`, then vectorize it using `np.vectorize()` and apply it to the `age` variable to create an `age_group` variable.
+
+(If you prefer, you can also use `pd.cut()` to create the `age_group` variable.)
+
+
+```{python}
+import numpy as np
+```
+```{python}
+# Your code here
+def assign_age_group(age):
+    if pd.isna(age):
+        return "Missing"
+    if age <= 37:
+        return "18-37"
+    if age <= 48:
+        return "38-48"
+    if age <= 58:
+        return "49-58"
+    return "59-88"
+```
+
+Now, check if we met our goal of having a similar number of patients in each age group using the `value_counts()` method:
+
+```{python}
+# Tabulate age groups
+tb["age_group"].value_counts(normalize=True)
+```
+
+**Checkpoint:** If you classified the age groups correctly, you will see that each age group has approximately 24-26% of the patients.
+
+## 3.2. Table of Costs by Age Group
+
+Next, summarize the total healthcare costs by age group. Use pandas methods to group by `age_group` and create a summary table with two variables:
+
+- The number of patients in each age group
+- The mean total cost for each age group
+
+Store the resulting DataFrame as an object called `age_cost_table`.
+
+
+```{python}
+# Create summary table for age groups
+age_cost_table = (
+    tb.groupby("age_group")
+    .agg(
+        number_of_patients=("total_cost", "size"),
+        mean_total_cost=("total_cost", "mean")
+    )
+    .reset_index()
+)
+
+age_cost_table
+```
+
+## 3.3. Visualize Costs by Age Group
+
+Using `plotly.express` and the costs summary table you created earlier, create a bar plot of mean costs by age group.
+
+```{python}
+# Your code here
+import plotly.express as px
+fig = px.bar(
+    age_cost_table,
+    x="age_group",
+    y="mean_total_cost",
+    title="Mean Healthcare Costs by Age Group"
+)
+fig.show()
+```
+
+Write a short interpretation of the plot.
+The analysis shows that mean healthcare costs vary across age groups, with patients aged 18–37 recording the highest average costs and those aged 49–58 recording the lowest. Costs decline across the first three age groups before rising among patients aged 59–88.
+
+# 4. Bonus Challenge (Optional)
+
+If you finish early and have extra time, you can explore and transform the dataset further.
+
+We can look at two types of health facilities in the dataset: private and public (government).
+
+```{python}
+# List of healthcare locations
+tb["first_visit_location"].unique()
+```
+
+Note: PHC = primary health center, GH = govt hospital, etc.
+
+## 4.1. Comparing Delays in Public vs Private Health Facilities
+
+Let's create a new variable indicating whether a healthcare location is private or public. We can do this using the `str.contains()` function from pandas.
+
+```{python}
+tb['first_visit_type'] = np.where(
+    tb['first_visit_location'].str.contains('Pvt'),
+    'Private',
+    'Public'
+)
+```
+
+
+
+```{python}
+tb['first_visit_type'] = np.where(
+    tb['first_visit_location'].str.contains('Pvt'),
+    'Private',
+    'Public'
+)
+```
+
+```{python}
+tb["first_visit_location"].value_counts()
+```
+Inspect the new variable in `tb`.
+
+Your assignment for this challenge is to summarize delays in treatment and compare the length of delays between private and public health facilities.
+
+
+```{python}
+# Summarize treatment delays by facility type
+# Summarize treatment delays by facility type
+delay_table = (
+    tb.groupby("first_visit_type")
+    .agg(
+        number_of_patients=("id", "size"),
+        mean_delay=("treatment_initiation_delay_(in_days)", "mean"),
+        median_delay=("treatment_initiation_delay_(in_days)", "median")
+    )
+    .reset_index()
+)
+delay_table
+```
+
+```{python}
+tb.columns
+```
+
+
+
+You can start by making a summary table of `treatment_initiation_delay_in_days`, grouped by `first_visit_type`. Then visualize the data and draw insights from your findings.
+
+
+
+```{python}
+import plotly.express as px
+fig = px.bar(
+    delay_table,
+    x="first_visit_type",
+    y="mean_delay",
+    title="Mean Treatment Initiation Delay by Facility Type",
+    labels={
+        "first_visit_type": "Facility Type",
+        "mean_delay": "Mean Treatment Delay (Days)"
+    }
+)
+fig.show()
+```
+
+The analysis indicates that patients who first visited public healthcare facilities experienced slightly longer treatment initiation delays compared to those who visited private facilities. The mean treatment initiation delay was approximately 9.3 days for public facilities and 8.4 days for private facilities, representing a difference of about 0.9 days. 

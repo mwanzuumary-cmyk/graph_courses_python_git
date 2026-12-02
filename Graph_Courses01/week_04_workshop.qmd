@@ -1,0 +1,111 @@
+
+---
+title: "India TB Pathways Analysis"
+format: html
+embedded: true
+execute:
+    echo: false
+author: "Mary Mbiti"
+---
+
+
+# Heading 1
+The India TB Pathways dataset. 
+ 
+
+ # Description
+
+This data examines the pre-diagnostic costs and health-seeking behavior of 880 new adult pulmonary tuberculosis patients registered at Primary Health Centres (PHCs).The dataset is  based on a study conducted in Vellore district, Tamil Nadu, India.
+
+
+# Displaying Tables
+
+
+```{python}
+import pandas as pd
+import plotly.express as px
+from itables import show
+
+```
+
+#Loadding the data
+
+```{python}
+df=pd.read_csv("week_04_workshop_files/india_tb_pathways_and_costs.csv")
+df.head()
+```
+
+# Age vs alcohol violin chart
+
+```{python}
+#| echo: false
+#crete a violin plot of Age vs alcohol consumption
+fig=px.violin(df, x="Alcohol", y="Age",title="Age vs Alcohol Consumption " )
+fig.show()
+```
+
+# Map  of Tamil Nadu Regions
+
+![Tamil Nadu](week_04_workshop_files/Image/tndistrict_1.png)
+
+
+# Bivariate plot of Age and Smoking status
+
+# Description of the chart
+
+
+
+**Age versus Smoking Status**
+
+### Age Versus Smoking Status
+
+The chart illustrates the distribution of smoking status across different ages. The study population ranged from **18 to 88 years**, with **60 years being the most frequently recorded age**. Non-smokers were the most common category in the dataset, generally outnumbering smokers across most ages.
+Smoking was more frequently observed among individuals aged approximately 40–65 years, although non-smokers remained predominant. 
+
+
+```{python}
+#| echo: false
+import plotly.express as px
+```
+
+
+```{python}
+#| echo: false
+fig=px.histogram(df,x="Age",color="Smoking",
+barmode="group",
+title="Age Versus Smoking Status")
+fig.show()
+```
+
+
+```{python}
+#| echo: false
+import pandas as pd
+df = pd.read_csv("week_04_workshop_files/india_tb_pathways_and_costs.csv")
+df.head()
+```
+
+
+## Heading 2
+loading data for max, min, and common age on smoking status
+
+```{python}
+#| echo: false
+max_age = int(df["Age"].max())
+min_age = int(df["Age"].min())
+common_age = df["Age"].mode()[0]
+common_smoking = df["Smoking"].mode()[0]
+```
+
+
+
+# Description
+Maximum, Minimum, and Most Common Age and Smoking Status
+
+```{python}
+#| echo: false
+print(max_age)
+print(min_age)
+print(common_age)
+print(common_smoking)
+```

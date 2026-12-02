@@ -1,0 +1,881 @@
+id,Sex,Age,Education,Employment,Alcohol,Smoking,WtinKgs,HtinCms,bmi,Diabetes,Form of TB,Chext Xray,first visit location,first visit cost,second visit location,second visit cost,third visit location,third visit cost,Health sys delay (in days),Treatment initiation delay (in days)
+100202,Male,57,Middle,Working,Yes,Yes,58.0,165.0,21.3,0,Ini smear +,,GH,0,,0,,0,15.0,10.0
+100396,Female,66,No Education,Non - Working,No,No,32.0,163.0,12.0,0,Ini smear -,Positive,Pvt. docto,1500,Pvt. clini,1000,Pvt. hospi,2500,60.0,4.0
+100590,Female,45,Missing,Non - Working,No,No,46.0,150.0,20.4,0,Ini smear -,Positive,Pvt. docto,2000,Pvt. docto,3000,PHC,0,43.0,21.0
+100687,Male,27,Middle,Non - Working,No,No,51.0,165.0,18.7,0,Ini smear +,,Pvt. hospi,20000,Pvt. hospi,1500,PHC,0,35.0,5.0
+100784,Male,54,Middle,Non - Working,No,No,39.0,160.0,15.2,0,Ini smear +,Positive,Pvt. docto,1000,GH,0,,0,14.0,6.0
+100978,Male,60,No Education,Working,No,No,43.0,155.0,17.9,0,Ini smear +,Positive,Pvt. docto,2000,GH,0,,0,14.0,10.0
+101075,Male,28,Primary,Working,No,No,47.0,165.0,17.3,0,Ini smear +,,Pvt. docto,1000,Pvt. docto,1000,PHC,0,7.0,2.0
+101172,Female,21,Graduate,Non - Working,No,No,31.0,160.0,12.1,0,Ini smear +,,GH,0,,0,,0,14.0,3.0
+101269,Male,34,Middle,Working,No,No,44.0,165.0,16.2,0,Ini smear +,Negative,T.Govt,0,,0,,0,6.0,4.0
+101366,Male,48,Middle,Working,No,No,40.0,160.0,15.6,0,Ini smear +,,GH,0,,0,,0,10.0,6.0
+101560,Male,40,No Education,Working,No,No,58.0,166.0,21.0,0,Ini smear +,,Pvt. docto,750,GH,0,,0,14.0,3.0
+101657,Male,46,Middle,Working,Yes,Yes,42.0,165.0,15.4,0,Ini smear +,,Pvt. docto,5000,GH,0,,0,21.0,3.0
+101948,Female,30,Secondary,Working,No,No,38.0,152.0,16.4,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,14.0,6.0
+102045,Male,38,Primary,Working,No,No,38.0,160.0,14.8,0,Ini smear +,,Pvt. docto,800,PHC,0,,0,21.0,3.0
+102142,Male,27,Secondary,Working,No,No,40.0,152.0,17.3,1,Ini smear +,,GH,0,,0,,0,14.0,6.0
+102433,Male,35,No Education,Working,No,No,45.0,150.0,20.0,0,Ini smear +,,PHC,0,GH,0,,0,10.0,7.0
+102627,Male,52,Primary,Non - Working,No,No,36.0,150.0,16.0,0,Ini smear +,,Pvt. docto,300,GH,0,,0,21.0,1.0
+102724,Male,52,Middle,Working,No,No,60.0,169.0,21.0,1,Ini smear +,Negative,Pvt. docto,1000,Pvt. clini,250,GH,0,14.0,3.0
+102821,Male,38,Middle,Working,Yes,No,40.0,162.0,15.2,0,Ini smear +,,Pvt. docto,800,Pvt. clini,200,GH,0,21.0,3.0
+102918,Male,30,Primary,Working,No,No,35.0,145.0,16.6,0,Ini smear +,,Pvt. docto,200,Pvt. clini,500,GH,0,14.0,1.0
+103015,Female,36,Middle,Working,No,No,48.0,145.0,22.8,0,Ini smear +,Negative,GH,0,,0,,0,3.0,4.0
+103209,Male,65,No Education,Non - Working,No,No,48.0,162.0,18.3,0,Ini smear +,,Pvt. clini,300,GH,0,,0,60.0,0.0
+103306,Female,25,Middle,Working,No,No,45.0,150.0,20.0,0,Ini smear -,Positive,Pvt. docto,2000,Pvt. docto,700,GH,0,60.0,1.0
+103403,Female,51,No Education,Non - Working,No,No,40.0,165.0,14.7,0,Ini smear +,Positive,Pvt. docto,200,GH,0,,0,14.0,7.0
+103500,Male,65,No Education,Non - Working,No,No,35.0,162.0,13.3,0,Ini smear +,,Pvt. docto,200,GH,0,,0,21.0,8.0
+103694,Male,55,Middle,Working,No,No,46.0,155.0,19.1,0,Ini smear +,Negative,Pvt. docto,500,GH,0,,0,14.0,1.0
+103791,Female,22,Higher Secondary,Non - Working,No,No,32.0,145.0,15.2,0,Ini smear +,Negative,Pvt. docto,250,GH,0,,0,21.0,9.0
+103888,Male,35,Primary,Working,No,No,46.0,160.0,18.0,0,Ini smear +,,Pvt. docto,250,GH,0,,0,30.0,2.0
+103985,Male,32,Primary,Working,No,No,46.0,162.0,17.5,0,Ini smear +,,Pvt. docto,500,Pvt. hospi,1000,GH,0,19.0,0.0
+104082,Male,55,Secondary,Working,No,No,52.0,163.0,19.6,0,Ini smear +,,Pvt. docto,200,GH,0,,0,21.0,5.0
+104179,Male,55,Middle,Working,No,No,40.0,165.0,14.7,0,Ini smear +,Negative,Pvt. docto,200,GH,0,,0,14.0,5.0
+104276,Male,38,Primary,Working,No,No,49.0,165.0,18.0,0,Ini smear +,Positive,Pvt. docto,300,GH,0,,0,21.0,4.0
+104373,Male,55,No Education,Non - Working,No,No,49.0,165.0,18.0,0,Ini smear +,,Pvt. docto,250,GH,0,,0,14.0,2.0
+108835,Male,55,No Education,Working,No,No,47.0,160.0,18.4,0,Ini smear +,,GH,0,,0,,0,14.0,18.0
+200209,Male,25,Higher Secondary,Working,Yes,No,43.0,150.0,19.1,0,Ini smear +,,Pvt. docto,3000,Pvt. hospi,1500,GH,0,9.0,21.0
+200306,Male,42,No Education,Working,Yes,No,45.0,175.0,14.7,0,Ini smear +,,Pvt. docto,500,Pvt. docto,2000,GH,0,30.0,
+200403,Female,50,No Education,Non - Working,No,No,35.0,145.0,16.6,0,Ini smear -,Positive,GH,0,Pvt. docto,500,,0,15.0,
+200500,Male,54,No Education,Working,Yes,Yes,34.0,150.0,15.1,0,Ini smear +,,Pvt. docto,500,Pvt. clini,100,GH,0,15.0,31.0
+200694,Male,48,No Education,Working,Yes,Yes,35.0,161.0,13.5,0,Ini smear +,,Pvt. clini,500,Pvt. clini,300,Pvt. docto,4000,20.0,5.0
+200791,Female,55,No Education,Non - Working,No,No,38.0,150.0,16.9,0,Ini smear +,,Pvt. docto,850,GH,0,,0,30.0,4.0
+200888,Male,27,Primary,Working,Yes,No,48.0,150.0,21.3,0,Ini smear +,,Pvt. docto,600,T.Pvt,2500,Pvt. hospi,2500,17.0,9.0
+201082,Male,57,Middle,Working,Yes,Yes,38.0,145.0,18.1,0,Ini smear +,,Pvt. docto,600,GH,0,,0,30.0,7.0
+201179,Female,20,Higher Secondary,Non - Working,No,No,36.0,140.0,18.4,0,Ini smear +,Positive,GH,0,,0,,0,14.0,1.0
+201276,Female,30,No Education,Working,No,No,34.0,140.0,17.3,0,Ini smear +,,Pvt. docto,2500,T.Govt,0,,0,30.0,8.0
+201373,Male,52,Primary,Working,Yes,Yes,45.0,165.0,16.5,0,Ini smear +,,Pvt. docto,200,GH,0,,0,90.0,4.0
+201470,Male,40,Middle,Working,Yes,No,62.0,170.0,21.5,0,Ini smear +,,Pvt. docto,200,PHC,0,,0,30.0,1.0
+201761,Male,38,Secondary,Working,Yes,No,57.0,165.0,20.9,0,Ini smear +,,Pvt. clini,1000,GH,0,,0,30.0,36.0
+201858,Male,70,No Education,Working,Yes,No,34.0,150.0,15.1,0,Ini smear -,Positive,GH,500,,0,,0,14.0,1.0
+202246,Male,27,No Education,Working,No,No,46.0,155.0,19.1,0,Ini smear -,,Pvt. hospi,1000,GH,0,,0,15.0,5.0
+202343,Female,35,Primary,Working,No,No,35.0,150.0,15.6,0,Ini smear +,,GH,0,,0,,0,7.0,5.0
+202440,Male,24,Secondary,Working,Yes,No,42.0,150.0,18.7,0,Missing,Positive,Pvt. docto,750,Pvt. docto,250,GH,0,7.0,3.0
+202537,Female,45,No Education,Working,No,No,44.0,160.0,17.2,0,Ini smear +,,Pvt. docto,500,GH,0,,0,7.0,4.0
+202634,Male,73,Primary,Working,Yes,Yes,46.0,150.0,20.4,0,Ini smear -,,Pvt. docto,500,Pvt. hospi,2000,GH,0,15.0,3.0
+202731,Male,60,No Education,Working,Yes,Yes,52.0,150.0,23.1,0,Ini smear -,,Pvt. docto,200,Pvt. docto,1200,GH,0,30.0,4.0
+202828,Female,30,No Education,Working,No,No,35.0,150.0,15.6,0,Ini smear +,,Pvt. hospi,5000,GH,0,,0,13.0,43.0
+202925,Male,42,Primary,Working,Yes,No,50.0,150.0,22.2,0,Ini smear +,,GH,500,,0,,0,30.0,7.0
+203022,Female,24,Secondary,Working,No,No,33.0,140.0,16.8,0,Ini smear +,,GH,0,,0,,0,7.0,3.0
+203119,Male,24,Higher Secondary,Working,Yes,Yes,46.0,165.0,16.9,0,Ini smear +,,Pvt. hospi,900,Pvt. hospi,1500,GH,0,90.0,2.0
+203216,Female,28,Secondary,Working,No,No,46.0,150.0,20.4,0,Ini smear +,Positive,Pvt. docto,3000,Pvt. docto,2000,Pvt. hospi,4000,7.0,23.0
+203313,Female,40,No Education,Working,No,No,40.5,145.0,19.3,0,Ini smear +,Positive,Pvt. clini,100,Pvt. hospi,3000,GH,0,15.0,31.0
+203410,Male,20,Secondary,Working,No,No,44.0,160.0,17.2,0,Ini smear +,Positive,Pvt. clini,500,Pvt. hospi,15000,GH,0,15.0,6.0
+203507,Male,38,Middle,Working,Yes,No,33.0,150.0,14.7,0,Ini smear +,,Pvt. hospi,1500,T.Govt,0,GH,0,32.0,32.0
+203604,Female,22,Middle,Non - Working,No,No,40.0,155.0,16.6,0,Ini smear +,,Pvt. hospi,1500,GH,0,,0,7.0,3.0
+204089,Female,45,No Education,Working,No,No,49.0,150.0,21.8,0,Ini smear +,Negative,Pvt. clini,500,Pvt. docto,200,Pvt. hospi,300,30.0,21.0
+204186,Male,26,Primary,Working,Yes,No,45.0,150.0,20.0,0,Ini smear -,Positive,Pvt. hospi,500,Pvt. docto,2000,GH,0,15.0,8.0
+204380,Female,21,Middle,Working,No,No,38.0,145.0,18.1,0,Ini smear +,,Pvt. clini,500,Pvt. docto,600,GH,0,15.0,7.0
+204477,Male,39,No Education,Working,Yes,No,54.0,150.0,24.0,1,Ini smear -,Positive,Pvt. docto,1000,GH,0,,0,20.0,17.0
+204574,Male,55,No Education,Working,Yes,Yes,59.0,150.0,26.2,0,Ini smear +,,Pvt. clini,500,Pvt. clini,1500,GH,0,25.0,0.0
+204671,Male,34,Primary,Working,Yes,No,47.0,160.0,18.4,0,Ini smear +,,Pvt. docto,250,GH,0,,0,10.0,10.0
+204768,Female,24,Middle,Working,No,No,37.0,140.0,18.9,0,Ini smear -,Positive,GH,0,Tambram Sanatorium,0,,0,27.0,25.0
+205059,Male,38,Primary,Working,Yes,Yes,48.0,175.0,15.7,0,Ini smear +,,Pvt. docto,1500,GH,0,,0,90.0,5.0
+205156,Male,45,Primary,Working,No,No,75.0,170.0,26.0,1,Ini smear -,Positive,Pvt. docto,500,GH,0,,0,15.0,10.0
+205253,Male,55,No Education,Working,No,No,32.0,170.0,11.1,0,Ini smear +,,Pvt. docto,1200,GH,0,,0,16.0,4.0
+205350,Male,35,Primary,Working,Yes,Yes,50.3,150.0,22.4,0,Ini smear +,Positive,Pvt. docto,1000,GH,0,,0,30.0,5.0
+205544,Female,19,Secondary,Working,No,No,43.0,150.0,19.1,0,Ini smear +,Negative,Pvt. hospi,1300,Pvt. clini,200,GH,0,30.0,7.0
+205641,Male,60,Primary,Working,Yes,Yes,48.0,165.0,17.6,0,Ini smear +,,Pvt. docto,650,Pvt. hospi,500,GH,0,30.0,7.0
+205738,Male,18,Secondary,Working,No,No,45.0,148.0,20.5,0,Ini smear +,,Pvt. clini,600,Pvt. hospi,400,GH,0,24.0,0.0
+206126,Female,45,No Education,Non - Working,No,No,33.0,150.0,14.7,0,Ini smear +,,PHC,0,GH,0,,0,17.0,15.0
+206223,Male,19,Graduate,Non - Working,No,No,34.0,150.0,15.1,0,Ini smear +,,GH,0,,0,,0,30.0,5.0
+206320,Male,39,Secondary,Working,Yes,Yes,37.0,160.0,14.5,0,Ini smear +,,GH,0,,0,,0,14.0,24.0
+206417,Male,36,Primary,Working,No,Yes,39.0,160.0,15.2,0,Ini smear -,Positive,Tambram sanatorium,0,,0,,0,30.0,55.0
+206611,Male,37,Primary,Working,No,No,48.0,170.0,16.6,0,Ini smear +,,Pvt. hospi,500,PHC,0,GH,0,23.0,7.0
+206708,Male,25,Middle,Working,Yes,No,40.0,150.0,17.8,0,Ini smear -,Positive,Tambram sanatorium,0,Pvt. docto,1000,GH,0,18.0,12.0
+206805,Male,36,No Education,Working,Yes,No,54.0,150.0,24.0,0,Ini smear +,Negative,Pvt. hospi,1450,Pvt. hospi,4500,,0,14.0,50.0
+300119,Female,50,No Education,Working,No,No,43.0,130.0,25.4,0,Ini smear +,,Pvt. clini,600,Pvt. hospi,1400,GH,0,15.0,0.0
+300313,Male,62,Primary,Working,No,Yes,36.0,150.0,16.0,0,Ini smear +,Positive,PHC,0,Pvt. docto,220,GH,0,20.0,1.0
+300507,Female,40,No Education,Working,No,Yes,30.0,140.0,15.3,0,Ini smear +,,Pvt. clini,500,GH,0,,0,13.0,23.0
+300604,Female,50,Primary,Working,No,No,42.0,151.0,18.4,0,Ini smear -,Positive,PHC,0,GH,0,,0,7.0,2.0
+300992,Male,52,Middle,Working,Yes,Yes,45.0,160.0,17.6,0,Ini smear +,,Pvt. docto,150,Pvt. hospi,400,GH,0,10.0,6.0
+301380,Male,57,Higher Secondary,Non - Working,No,No,45.0,161.0,17.4,0,Ini smear +,Positive,Pvt. clini,400,Pvt. docto,200,GH,0,15.0,4.0
+301477,Male,67,Higher Secondary,Working,No,No,55.0,161.0,21.2,0,Ini smear +,,Pvt. hospi,900,GH,0,,0,60.0,3.0
+301574,Male,65,No Education,Working,No,No,47.0,159.0,18.6,0,Ini smear +,,Pvt. docto,5000,GH,0,,0,25.0,5.0
+301671,Male,75,Primary,Working,No,Yes,41.0,152.0,17.7,0,Ini smear +,Negative,Pvt. hospi,3000,PHC,0,GH,0,7.0,2.0
+301865,Male,60,Primary,Non - Working,No,No,50.0,165.0,18.4,0,Ini smear +,Positive,PHC,0,Pvt. docto,2000,GH,0,25.0,5.0
+301962,Female,65,No Education,Non - Working,No,No,38.0,156.0,15.6,0,Ini smear +,Positive,Pvt. hospi,400,PHC,0,GH,0,21.0,3.0
+302059,Female,40,No Education,Non - Working,No,No,42.0,154.0,17.7,0,Ini smear -,Positive,Tambram sanatorium,0,,0,,0,10.0,23.0
+302253,Male,30,No Education,Working,No,No,50.0,150.0,22.2,0,Ini smear +,,Pvt. clini,1000,GH,0,,0,7.0,3.0
+302350,Female,26,No Education,Non - Working,No,No,34.0,156.0,14.0,0,Ini smear +,,GH,0,,0,,0,7.0,2.0
+302447,Male,65,No Education,Working,No,No,53.0,170.0,18.3,0,Ini smear +,,T.Pvt,2000,Pvt. hospi,15000,GH,0,,2.0
+302544,Female,45,No Education,Non - Working,No,No,37.0,157.0,15.0,0,Ini smear +,,PHC,0,GH,0,,0,7.0,2.0
+302641,Male,24,Secondary,Working,No,No,45.0,167.0,16.1,0,Ini smear +,,GH,0,,0,,0,6.0,4.0
+302738,Male,38,Primary,Working,No,No,50.0,160.0,19.5,0,Ini smear -,Positive,GH,0,,0,,0,20.0,9.0
+302835,Female,31,Middle,Working,No,No,35.0,152.0,15.1,0,Ini smear +,,Pvt. hospi,2500,GH,0,,0,15.0,2.0
+302932,Male,57,No Education,Non - Working,No,No,38.0,158.0,15.2,0,Ini smear +,Positive,Pvt. hospi,0,,0,,0,10.0,5.0
+303320,Male,67,No Education,Working,No,No,47.0,150.0,20.9,0,Ini smear -,Positive,PHC,0,Pvt. docto,10000,GH,0,60.0,7.0
+303417,Male,42,Secondary,Working,Yes,No,59.0,149.0,26.6,0,Ini smear +,Positive,Pvt. docto,700,GH,0,,0,40.0,6.0
+303514,Male,64,Primary,Non - Working,No,No,39.0,152.0,16.9,0,Ini smear +,,Pvt. docto,20000,PHC,0,GH,0,210.0,4.0
+303611,Male,42,No Education,Working,No,No,52.0,152.0,22.5,0,Ini smear +,Positive,PHC,0,Pvt. docto,500,Pvt. hospi,3000,11.0,8.0
+303708,Male,36,Secondary,Working,No,No,45.0,160.0,17.6,0,Ini smear +,,PHC,0,PHC,0,Tambram Sanatorium,0,30.0,1.0
+303805,Female,40,Primary,Working,No,No,38.0,152.0,16.4,0,Ini smear +,Positive,PHC,0,GH,0,,0,20.0,5.0
+303902,Male,48,No Education,Working,No,No,48.0,151.0,21.1,0,Ini smear +,Positive,Pvt. clini,4000,PHC,0,GH,0,10.0,1.0
+304096,Male,44,Secondary,Working,No,No,47.4,164.0,17.6,1,Ini smear +,Positive,Pvt. docto,6000,GH,0,,0,10.0,13.0
+304193,Male,37,No Education,Working,No,No,42.0,130.0,24.9,0,Ini smear +,Positive,Pvt. docto,1000,GH,0,,0,10.0,7.0
+304290,Male,45,No Education,Working,No,No,42.0,165.0,15.4,0,Ini smear +,,Pvt. clini,400,GH,0,,0,30.0,21.0
+304484,Male,55,Primary,Non - Working,No,No,39.1,162.0,14.9,0,Ini smear +,Positive,PHC,0,GH,0,,0,15.0,5.0
+304678,Male,42,Primary,Working,No,Yes,39.0,165.0,14.3,0,Ini smear +,,GH,0,,0,,0,14.0,1.0
+304775,Male,19,Middle,Non - Working,No,No,45.0,178.0,14.2,0,Ini smear +,Positive,Pvt. clini,100,GH,0,,0,10.0,0.0
+304969,Male,45,No Education,Working,No,No,42.0,156.0,17.3,0,Ini smear +,Positive,PHC,0,Pvt. hospi,1000,T.Govt,0,15.0,14.0
+305066,Male,60,Primary,Non - Working,No,Yes,56.0,155.0,23.3,0,Ini smear -,Positive,Pvt. docto,500,PHC,0,GH,0,15.0,0.0
+305163,Male,45,No Education,Non - Working,No,No,61.0,162.0,23.2,0,Ini smear -,,PHC,0,GH,0,,0,10.0,7.0
+305357,Male,30,No Education,Working,Yes,No,43.0,175.0,14.0,0,Ini smear +,,GH,0,,0,,0,14.0,22.0
+305454,Male,40,Middle,Working,No,No,61.0,166.0,22.1,1,Ini smear +,Negative,Pvt. hospi,2500,GH,0,,0,14.0,1.0
+305551,Male,58,Secondary,Working,No,No,48.0,157.0,19.5,0,Ini smear -,Positive,Pvt. docto,500,GH,0,,0,14.0,4.0
+305648,Male,60,Primary,Non - Working,No,No,41.4,158.0,16.6,0,Ini smear -,Positive,Pvt. docto,1000,Pvt. hospi,2000,PHC,0,15.0,5.0
+400126,Male,20,Middle,Working,No,No,35.0,161.0,13.5,0,Ini smear +,,GH,0,Pvt. clini,200,Pvt. docto,300,28.0,6.0
+400223,Male,35,No Education,Working,Yes,Yes,40.0,165.0,14.7,0,Ini smear +,Negative,Pvt. clini,1000,Pvt. clini,400,GH,0,30.0,13.0
+400320,Male,50,Primary,Working,No,No,40.0,160.0,15.6,0,Ini smear +,,GH,600,,0,,0,6.0,1.0
+400417,Female,25,Primary,Working,No,No,43.0,159.0,17.0,0,Ini smear +,,Pvt. docto,250,GH,0,,0,4.0,3.0
+400611,Male,55,Primary,Working,No,No,45.0,157.0,18.3,1,Ini smear +,,Pvt. docto,1700,Pvt. docto,6000,GH,0,45.0,1.0
+400708,Female,42,No Education,Working,No,No,40.0,150.0,17.8,1,Ini smear +,,Pvt. docto,3750,Pvt. clini,850,GH,0,4.0,1.0
+400805,Male,50,No Education,Working,Yes,Yes,42.0,161.0,16.2,0,Ini smear +,,Other,2500,Other,2000,GH,0,365.0,5.0
+401484,Male,30,Secondary,Working,Yes,No,43.0,171.0,14.7,1,Ini smear +,,Pvt. hospi,15000,GH,0,,0,60.0,2.0
+401581,Male,42,Middle,Working,Yes,No,37.0,166.0,13.4,0,Ini smear +,,Pvt. clini,800,GH,0,,0,14.0,0.0
+401678,Male,55,No Education,Working,Yes,Yes,47.0,168.0,16.7,0,Ini smear +,,Pvt. clini,2000,Pvt. clini,3000,GH,0,365.0,4.0
+401775,Male,47,No Education,Working,No,No,52.0,171.0,17.8,0,Ini smear -,Positive,Pvt. clini,3000,GH,0,,0,30.0,3.0
+401872,Male,35,Primary,Working,Yes,No,50.0,172.0,16.9,0,Ini smear +,Negative,GH,0,,0,,0,15.0,5.0
+401969,Female,44,No Education,Working,No,No,45.0,147.0,20.8,1,Ini smear +,Negative,Pvt. hospi,5000,,0,,0,180.0,1.0
+402163,Female,47,No Education,Non - Working,No,No,34.0,149.0,15.3,0,Ini smear +,,GH,0,,0,,0,7.0,4.0
+402357,Male,70,No Education,Non - Working,Yes,No,45.0,164.0,16.7,0,Ini smear +,,GH,0,,0,,0,3.0,3.0
+402454,Female,30,Primary,Working,No,No,36.0,158.0,14.4,0,Ini smear +,,GH,0,,0,,0,7.0,7.0
+402648,Male,67,No Education,Working,Yes,No,60.0,153.0,25.6,1,Ini smear +,,GH,0,,0,,0,7.0,4.0
+402842,Female,22,Higher Secondary,Non - Working,No,No,42.0,170.0,14.5,0,Ini smear +,,Pvt. clini,4000,GH,0,,0,31.0,7.0
+402939,Male,48,Primary,Non - Working,Yes,No,37.0,155.0,15.4,0,Ini smear +,Positive,Pvt. clini,6000,GH,0,,0,18.0,4.0
+403036,Male,29,Secondary,Working,No,No,45.0,159.0,17.8,0,Ini smear -,Positive,Pvt. hospi,1200,GH,0,,0,7.0,3.0
+403133,Male,63,No Education,Non - Working,No,No,47.0,168.0,16.7,0,Ini smear -,Positive,Pvt. clini,1500,GH,0,,0,3.0,12.0
+403327,Male,52,No Education,Working,Yes,Yes,44.0,166.0,16.0,0,Ini smear +,,Pvt. clini,2300,GH,0,,0,94.0,1.0
+403521,Male,38,Higher Secondary,Working,No,No,38.0,163.0,14.3,0,Ini smear -,Positive,PHC,0,,0,,0,7.0,22.0
+403618,Male,40,No Education,Working,No,Yes,51.0,166.0,18.5,0,Ini smear +,,Pvt. hospi,200,Pvt. hospi,3300,Pvt. hospi,350,15.0,0.0
+403812,Male,44,Secondary,Working,Yes,No,39.0,153.0,16.7,0,Ini smear +,,GH,200,,0,,0,8.0,37.0
+403909,Male,51,No Education,Working,No,No,40.0,167.0,14.3,1,Ini smear +,,Pvt. clini,1900,Tambram Sanatorium,0,GH,0,90.0,4.0
+404006,Female,19,Middle,Non - Working,No,No,35.0,150.0,15.6,0,Ini smear +,,Pvt. hospi,1500,GH,0,,0,14.0,9.0
+404103,Male,28,Primary,Working,Yes,Yes,40.0,153.0,17.1,0,Ini smear +,,Pvt. hospi,300,GH,0,,0,90.0,6.0
+404200,Male,42,Primary,Working,Yes,Yes,42.0,152.0,18.2,1,Ini smear +,Positive,Pvt. hospi,9500,Pvt. hospi,1700,GH,0,180.0,5.0
+404394,Female,22,Higher Secondary,Non - Working,No,No,36.0,163.0,13.5,0,Ini smear +,,Pvt. hospi,150,Pvt. hospi,3200,GH,0,14.0,14.0
+404491,Male,23,Higher Secondary,Working,No,No,50.0,175.0,16.3,0,Ini smear +,,Pvt. docto,170,PHC,0,GH,0,5.0,0.0
+404588,Male,23,Secondary,Working,No,No,41.0,164.0,15.2,0,Ini smear +,,Pvt. clini,650,GH,0,,0,15.0,5.0
+404685,Male,62,Secondary,Non - Working,No,No,47.0,167.0,16.9,1,Ini smear +,,Pvt. clini,500,GH,0,,0,14.0,10.0
+404879,Male,47,Primary,Working,No,No,50.0,172.0,16.9,0,Ini smear +,,PHC,0,Pvt. clini,1500,Pvt. hospi,7000,20.0,26.0
+404976,Male,39,Secondary,Working,Yes,No,56.0,169.0,19.6,0,Ini smear +,Negative,Pvt. hospi,5000,Pvt. hospi,1000,GH,0,180.0,9.0
+405073,Male,55,Primary,Working,No,No,52.0,166.0,18.9,0,Ini smear -,Positive,Pvt. docto,1500,PHC,0,,0,21.0,0.0
+405170,Male,62,Primary,Working,Yes,No,49.0,167.0,17.6,0,Ini smear +,Negative,Pvt. docto,350,Pvt. clini,1200,GH,0,15.0,0.0
+405267,Male,34,Secondary,Working,No,No,48.0,161.0,18.5,0,Ini smear -,Positive,Pvt. hospi,4000,GH,800,,0,7.0,14.0
+405364,Male,45,Primary,Working,Yes,Yes,40.0,150.0,17.8,0,Ini smear +,Negative,Pvt. docto,900,GH,0,,0,7.0,1.0
+405558,Female,45,No Education,Working,No,No,45.0,155.0,18.7,0,Ini smear +,,Pvt. docto,2000,GH,0,,0,150.0,0.0
+405946,Female,30,No Education,Working,No,No,40.5,143.0,19.8,0,Ini smear -,Positive,Pvt. docto,10000,GH,0,,0,40.0,35.0
+406140,Male,30,Primary,Working,Yes,Yes,50.2,171.0,17.2,0,Ini smear +,,Tambram sanatorium,0,,0,,0,6.0,12.0
+406237,Male,53,No Education,Working,Yes,Yes,40.5,153.0,17.3,0,Ini smear -,Positive,Pvt. docto,500,PHC,0,,0,14.0,2.0
+406528,Male,58,Middle,Non - Working,No,No,58.0,169.0,20.3,0,Ini smear +,,GH,0,,0,,0,3.0,3.0
+406625,Male,30,Middle,Working,No,No,41.0,165.0,15.1,0,Ini smear +,,PHC,0,,0,,0,7.0,0.0
+406722,Male,68,Primary,Working,No,Yes,38.0,152.0,16.4,0,Ini smear +,Negative,Pvt. docto,3000,GH,0,,0,7.0,2.0
+406819,Male,60,Primary,Non - Working,Yes,Yes,32.0,167.0,11.5,0,Ini smear +,,PHC,0,GH,0,,0,14.0,3.0
+406916,Male,21,Secondary,Working,No,No,51.0,162.0,19.4,0,Ini smear +,,PHC,0,,0,,0,7.0,3.0
+407013,Male,54,Primary,Non - Working,No,No,43.0,165.0,15.8,0,Ini smear +,,PHC,0,GH,0,,0,7.0,3.0
+407110,Male,60,No Education,Non - Working,No,No,43.0,166.0,15.6,0,Ini smear +,,Pvt. hospi,1500,PHC,0,,0,7.0,0.0
+407207,Female,55,No Education,Non - Working,No,No,42.0,150.0,18.7,0,Ini smear +,,GH,0,,0,,0,14.0,9.0
+407304,Male,50,Primary,Non - Working,No,Yes,69.0,173.0,23.1,1,Ini smear +,,Pvt. docto,1000,Pvt. clini,5000,GH,0,30.0,10.0
+407401,Female,38,Primary,Non - Working,No,No,45.0,162.0,17.1,0,Ini smear +,,GH,0,,0,,0,7.0,0.0
+407595,Female,45,No Education,Working,Yes,Yes,50.0,162.0,19.1,0,Ini smear +,,Pvt. docto,500,GH,0,,0,7.0,7.0
+407789,Male,55,No Education,Working,No,Yes,45.0,158.0,18.0,0,Ini smear -,Positive,GH,0,,0,,0,7.0,7.0
+407886,Female,60,No Education,Working,No,No,33.0,156.0,13.6,0,Ini smear +,,Pvt. hospi,4000,GH,0,,0,14.0,5.0
+407983,Male,60,Primary,Working,Yes,Yes,41.0,162.0,15.6,0,Ini smear +,,Pvt. hospi,2000,Pvt. hospi,1000,GH,0,14.0,6.0
+408080,Male,50,No Education,Working,Yes,No,37.0,168.0,13.1,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,7.0,2.0
+408177,Male,38,Middle,Working,No,No,52.0,166.0,18.9,0,Ini smear -,Positive,Pvt. docto,15000,GH,0,,0,14.0,1.0
+408274,Male,49,Secondary,Working,Yes,No,47.0,162.0,17.9,0,Ini smear +,,GH,0,,0,,0,7.0,7.0
+500133,Male,19,Higher Secondary,Non - Working,No,No,36.0,148.0,16.4,0,Ini smear +,,Pvt. hospi,10000,GH,0,,0,30.0,4.0
+500327,Female,35,Higher Secondary,Working,No,No,45.0,165.0,16.5,0,Ini smear +,,GH,0,GH,0,,0,7.0,9.0
+500424,Female,60,No Education,Working,No,No,50.0,165.0,18.4,0,Missing,Positive,Pvt. hospi,500,,0,,0,90.0,1.0
+500715,Male,65,Primary,Working,Yes,No,49.0,165.0,18.0,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,30.0,3.0
+500812,Male,55,Middle,Working,Yes,Yes,40.0,170.0,13.8,0,Ini smear +,,PHC,0,GH,0,,0,30.0,4.0
+500909,Male,60,Middle,Working,Yes,Yes,43.0,160.0,16.8,0,Ini smear +,,GH,0,Pvt. clini,800,GH,0,11.0,4.0
+501006,Female,23,Middle,Working,No,No,68.0,168.0,24.1,0,Ini smear -,Positive,Pvt. docto,15000,Pvt. hospi,5000,GH,0,120.0,0.0
+501200,Female,19,Secondary,Working,No,No,34.0,160.0,13.3,1,Ini smear +,Positive,Pvt. docto,5000,Pvt. hospi,1500,,0,90.0,7.0
+501394,Male,40,Primary,Working,Yes,No,38.0,158.0,15.2,1,Ini smear -,Positive,Pvt. docto,5000,GH,0,,0,30.0,6.0
+501588,Male,55,Middle,Working,Yes,Yes,42.0,165.0,15.4,0,Ini smear +,Positive,Pvt. hospi,30000,GH,0,,0,11.0,4.0
+501685,Male,38,No Education,Working,Yes,No,40.0,155.0,16.6,0,Ini smear +,Positive,Pvt. docto,1000,PHC,0,,0,30.0,4.0
+501782,Male,60,Primary,Working,No,Yes,35.0,160.0,13.7,0,Ini smear -,Positive,Pvt. docto,1000,Pvt. hospi,3000,,0,90.0,0.0
+501976,Female,55,No Education,Working,Yes,No,35.0,150.0,15.6,0,Ini smear +,,Pvt. hospi,600,PHC,0,,0,60.0,2.0
+502170,Male,45,No Education,Working,Yes,Yes,46.0,155.0,19.1,0,Ini smear +,Positive,GH,0,,0,,0,20.0,19.0
+502267,Male,45,No Education,Working,Yes,Yes,46.0,170.0,15.9,0,Ini smear +,,Pvt. hospi,2000,GH,0,,0,90.0,6.0
+502364,Male,48,Primary,Working,No,No,60.0,162.0,22.9,1,Ini smear +,,Pvt. docto,360,GH,0,,0,53.0,2.0
+502461,Female,28,Secondary,Non - Working,No,No,35.0,153.0,15.0,0,Ini smear +,Negative,Pvt. hospi,10000,T.Govt,0,,0,60.0,6.0
+502558,Male,60,No Education,Working,Yes,Yes,51.0,162.0,19.4,0,Ini smear +,Negative,Pvt. hospi,500,GH,0,,0,3.0,2.0
+502655,Male,25,Higher Secondary,Working,Yes,No,40.0,162.0,15.2,0,Ini smear +,,Pvt. docto,2000,PHC,0,GH,0,15.0,2.0
+502752,Male,56,No Education,Working,No,Yes,50.0,159.0,19.8,0,Ini smear -,Positive,Pvt. docto,800,GH,0,,0,60.0,9.0
+502849,Male,35,Middle,Working,No,No,46.0,161.0,17.7,0,Ini smear -,,GH,1000,,0,,0,7.0,8.0
+502946,Female,33,Middle,Non - Working,No,No,42.0,150.0,18.7,0,Ini smear +,,Pvt. docto,10000,Pvt. docto,3000,GH,0,90.0,10.0
+503043,Male,33,Middle,Working,Yes,No,62.0,160.0,24.2,0,Ini smear -,,Pvt. clini,2000,Pvt. docto,3000,GH,0,30.0,1.0
+503237,Male,33,No Education,Working,Yes,No,45.0,157.0,18.3,0,Ini smear +,,Pvt. docto,300,Pvt. hospi,3000,GH,0,30.0,12.0
+503431,Male,42,Primary,Working,No,Yes,47.0,156.0,19.3,0,Ini smear +,,GH,0,,0,,0,30.0,7.0
+503722,Female,47,Primary,Working,No,No,69.0,150.0,30.7,0,Ini smear -,Positive,GH,0,,0,,0,30.0,16.0
+503819,Female,47,No Education,Non - Working,No,No,40.0,140.0,20.4,0,Ini smear +,Positive,Pvt. docto,2500,GH,0,,0,30.0,4.0
+504110,Male,41,Primary,Working,Yes,Yes,35.0,150.0,15.6,0,Ini smear +,,Pvt. docto,2500,GH,0,,0,30.0,3.0
+504207,Female,50,No Education,Working,No,No,35.0,154.0,14.8,1,Ini smear -,,Pvt. docto,1500,GH,1000,,0,20.0,8.0
+504595,Female,21,Secondary,Non - Working,No,No,40.0,160.0,15.6,0,Ini smear -,,Pvt. docto,5000,GH,0,,0,60.0,31.0
+504789,Female,19,Secondary,Working,No,No,39.0,155.0,16.2,0,Ini smear +,,Pvt. docto,3000,GH,0,,0,9.0,12.0
+504886,Male,30,Higher Secondary,Working,Yes,No,55.0,165.0,20.2,0,Ini smear -,Positive,Tambram sanatorium,0,GH,0,,0,,6.0
+504983,Female,40,No Education,Working,No,No,45.0,145.0,21.4,0,Ini smear +,,Pvt. docto,5000,GH,0,,0,93.0,7.0
+505080,Male,65,No Education,Working,Yes,Yes,67.0,170.0,23.2,0,Ini smear -,Positive,Pvt. docto,850,GH,0,,0,60.0,16.0
+505274,Female,60,No Education,Working,No,No,47.0,155.0,19.6,0,Ini smear +,,GH,0,,0,,0,5.0,3.0
+505371,Male,62,No Education,Non - Working,Yes,Yes,46.0,155.0,19.1,0,Ini smear +,,PHC,0,,0,,0,60.0,15.0
+505468,Male,56,No Education,Working,Yes,Yes,55.0,166.0,20.0,0,Ini smear +,,Pvt. docto,1700,GH,0,,0,19.0,35.0
+505565,Male,60,No Education,Working,Yes,Yes,56.0,170.0,19.4,0,Ini smear +,,PHC,0,GH,0,,0,,5.0
+505759,Male,43,No Education,Working,Yes,Yes,60.0,160.0,23.4,0,Ini smear -,Positive,GH,0,,0,,0,10.0,3.0
+505856,Female,57,No Education,Working,No,No,45.0,155.0,18.7,0,Ini smear -,Positive,Tambram sanatorium,0,GH,0,,0,120.0,11.0
+506050,Male,65,Middle,Working,No,No,40.0,170.0,13.8,0,Ini smear +,,Pvt. hospi,500,Pvt. hospi,0,GH,0,60.0,6.0
+506341,Female,26,Graduate & Above,Non - Working,No,No,43.0,163.0,16.2,0,Ini smear +,,GH,0,Pvt. docto,4000,Pvt. clini,1500,7.0,2.0
+506438,Male,35,No Education,Working,Yes,Yes,59.0,166.0,21.4,0,Ini smear +,,Pvt. docto,850,PHC,0,,0,21.0,4.0
+506535,Male,39,Middle,Working,Yes,Yes,42.0,162.0,16.0,1,Ini smear +,,Pvt. docto,2800,Pvt. docto,1000,GH,0,7.0,0.0
+506632,Female,38,No Education,Working,No,No,41.0,150.0,18.2,0,Ini smear +,,GH,0,,0,,0,49.0,6.0
+506729,Male,63,Primary,Working,Yes,Yes,37.0,160.0,14.5,0,Ini smear +,,Pvt. docto,10000,Pvt. hospi,15000,Pvt. hospi,10000,210.0,11.0
+506826,Female,35,Primary,Working,No,No,42.0,160.0,16.4,0,Ini smear +,Negative,Pvt. docto,3000,GH,0,,0,240.0,3.0
+506923,Male,40,Middle,Working,Yes,No,43.0,164.0,16.0,0,Ini smear -,Positive,Pvt. docto,800,GH,0,,0,60.0,14.0
+507020,Male,48,Primary,Working,Yes,No,38.0,168.0,13.5,0,Ini smear +,,Pvt. docto,2000,GH,0,,0,90.0,25.0
+507117,Male,45,No Education,Working,Yes,No,39.0,165.0,14.3,0,Ini smear +,,PHC,0,PHC,0,GH,0,120.0,2.0
+507214,Male,25,Primary,Working,Yes,Yes,41.0,165.0,15.1,0,Ini smear +,,Pvt. docto,300,Pvt. docto,450,Pvt. docto,500,14.0,2.0
+507311,Male,65,No Education,Working,No,No,40.0,160.0,15.6,0,Ini smear -,Positive,Tambram sanatorium,500,,0,,0,120.0,38.0
+507408,Female,50,No Education,Working,No,No,32.0,144.0,15.4,0,Ini smear -,Positive,GH,0,Pvt. hospi,5000,,0,35.0,20.0
+507505,Male,31,Middle,Working,Yes,Yes,45.0,167.0,16.1,0,Ini smear +,,Pvt. hospi,8000,GH,0,,0,30.0,0.0
+507602,Female,40,Primary,Working,No,No,41.0,152.0,17.7,0,Ini smear -,Positive,Pvt. docto,200,GH,0,,0,14.0,3.0
+600140,Male,50,Primary,Working,Yes,Yes,34.5,165.0,12.7,0,Ini smear +,Positive,Pvt. clini,300,T.Govt,0,,0,19.0,3.0
+600237,Male,54,Primary,Working,No,No,54.5,170.0,18.9,0,Ini smear +,,T.Govt,0,GH,0,,0,90.0,8.0
+600334,Male,40,No Education,Working,No,No,41.5,165.0,15.2,0,Ini smear +,,Pvt. hospi,100,Tambram Sanatorium,0,,0,14.0,15.0
+600431,Male,65,No Education,Working,Yes,No,42.0,165.0,15.4,0,Ini smear +,,Pvt. docto,50,GH,0,,0,7.0,2.0
+600528,Male,38,Primary,Working,Yes,No,47.0,168.0,16.7,0,Ini smear +,Positive,GH,0,,0,,0,7.0,13.0
+600625,Male,65,No Education,Working,No,No,57.0,165.0,20.9,0,Ini smear +,Positive,Pvt. docto,600,PHC,0,,0,91.0,7.0
+600722,Male,30,Primary,Working,No,No,40.0,165.0,14.7,0,Ini smear +,,Tambram sanatorium,0,GH,0,,0,60.0,2.0
+600819,Female,47,No Education,Non - Working,No,No,55.0,155.0,22.9,1,Ini smear +,Positive,Pvt. docto,600,GH,0,,0,30.0,5.0
+600916,Male,30,Secondary,Working,No,No,47.0,165.0,17.3,1,Ini smear +,,Pvt. clini,700,GH,0,,0,30.0,4.0
+601013,Male,35,Primary,Working,No,No,57.0,167.0,20.4,0,Ini smear -,Positive,Pvt. hospi,1000,Tambram Sanatorium,0,,0,,1.0
+601110,Male,54,Secondary,Working,Yes,Yes,36.0,150.0,16.0,0,Ini smear +,,GH,0,GH,0,,0,20.0,0.0
+601304,Male,55,Middle,Working,Yes,No,60.0,165.0,22.0,0,Ini smear +,,GH,0,,0,,0,15.0,1.0
+601401,Female,24,Graduate,Working,No,No,35.0,155.0,14.6,0,Ini smear +,,Pvt. docto,750,Tambram Sanatorium,0,,0,30.0,5.0
+601595,Female,35,No Education,Working,No,No,31.0,150.0,13.8,0,Ini smear +,,Pvt. hospi,350,GH,0,,0,30.0,5.0
+601692,Male,45,Primary,Working,Yes,Yes,48.0,160.0,18.7,0,Ini smear -,Positive,Pvt. docto,300,T.Govt,0,,0,30.0,9.0
+601789,Male,48,Middle,Working,Yes,Yes,38.1,160.0,14.9,0,Missing,Positive,Pvt. clini,300,Pvt. hospi,700,PHC,0,30.0,0.0
+601983,Male,50,Middle,Working,No,No,59.0,170.0,20.4,1,Ini smear +,,Pvt. clini,150,Pvt. hospi,600,PHC,0,4.0,9.0
+602080,Male,63,Secondary,Working,Yes,Yes,50.0,155.0,20.8,1,Ini smear +,Positive,Pvt. hospi,350,Tambram Sanatorium,0,GH,0,30.0,19.0
+602177,Male,37,Primary,Working,No,Yes,46.3,170.0,16.0,0,Ini smear +,,Pvt. docto,200,PHC,0,,0,30.0,4.0
+602274,Female,32,Secondary,Non - Working,No,No,67.3,155.0,28.0,0,Ini smear +,,Pvt. clini,200,GH,0,,0,30.0,2.0
+602371,Male,45,No Education,Working,Yes,No,46.8,165.0,17.2,0,Ini smear +,,PHC,0,,0,,0,30.0,13.0
+602468,Male,60,Primary,Working,No,No,56.8,160.0,22.2,0,Ini smear -,Positive,Pvt. docto,300,Tambram Sanatorium,0,,0,30.0,6.0
+602565,Male,40,Middle,Working,Yes,No,51.0,160.0,19.9,1,Ini smear +,Positive,T.Govt,0,GH,0,,0,30.0,4.0
+602662,Male,43,Primary,Working,Yes,Yes,33.0,155.0,13.7,0,Ini smear +,,Pvt. docto,200,GH,0,,0,7.0,5.0
+602759,Male,41,Middle,Working,Yes,Yes,50.0,155.0,20.8,1,Ini smear +,Positive,Pvt. hospi,2300,PHC,0,,0,21.0,3.0
+602856,Male,40,No Education,Working,Yes,Yes,40.0,155.0,16.6,0,Ini smear +,Positive,Pvt. hospi,1200,Tambram Sanatorium,0,,0,21.0,7.0
+602953,Female,55,Middle,Working,No,No,40.0,156.0,16.4,1,Ini smear +,,Pvt. docto,300,Pvt. hospi,1500,PHC,0,30.0,20.0
+603050,Male,65,Primary,Non - Working,Yes,Yes,45.0,170.0,15.6,0,Ini smear +,,Pvt. hospi,250,GH,0,,0,14.0,14.0
+603147,Female,60,Middle,Non - Working,No,No,31.0,155.0,12.9,0,Ini smear -,Positive,Pvt. hospi,600,GH,0,,0,14.0,3.0
+603244,Male,54,Middle,Working,Yes,No,80.0,160.0,31.2,0,Ini smear -,Positive,Pvt. hospi,750,GH,0,,0,36.0,110.0
+603341,Female,20,Secondary,Non - Working,No,No,35.0,155.0,14.6,0,Ini smear -,Positive,Pvt. hospi,700,Tambram Sanatorium,0,,0,14.0,2.0
+603438,Male,55,Primary,Working,Yes,Yes,37.0,165.0,13.6,0,Ini smear +,,Pvt. clini,450,GH,0,,0,30.0,9.0
+603632,Female,47,Primary,Non - Working,No,No,43.3,150.0,19.2,0,Ini smear -,Positive,Pvt. docto,500,Tambram Sanatorium,0,,0,21.0,13.0
+603729,Male,45,No Education,Working,Yes,Yes,45.0,170.0,15.6,0,Ini smear +,Positive,Pvt. docto,300,GH,0,,0,30.0,59.0
+603826,Male,25,Higher Secondary,Working,Yes,No,45.0,165.0,16.5,0,Ini smear +,,Pvt. hospi,600,GH,0,,0,14.0,1.0
+603923,Female,55,No Education,Working,No,No,30.4,149.0,13.7,0,Ini smear +,,Pvt. docto,400,T.Govt,0,,0,30.0,8.0
+604020,Male,69,No Education,Working,Yes,Yes,46.2,163.0,17.4,0,Ini smear +,,Pvt. hospi,400,GH,0,,0,14.0,5.0
+604117,Male,30,Primary,Working,Yes,No,47.4,167.0,17.0,0,Ini smear +,Positive,GH,1000,Tambram Sanatorium,0,,0,150.0,40.0
+604214,Male,19,Higher Secondary,Working,Yes,Yes,47.0,170.0,16.3,0,Ini smear -,Positive,Pvt. hospi,8000,Pvt. docto,300,T.Govt,500,30.0,7.0
+604408,Male,45,Secondary,Working,Yes,Yes,52.1,150.0,23.2,1,Ini smear -,Positive,Pvt. clini,1000,GH,0,T.Govt,0,30.0,10.0
+604505,Male,45,Secondary,Working,Yes,No,35.2,150.0,15.6,1,Ini smear +,,Pvt. hospi,600,Pvt. docto,850,Tambram Sanatorium,0,30.0,9.0
+604602,Male,41,Primary,Working,Yes,No,45.0,173.0,15.0,1,Ini smear +,Positive,Pvt. docto,900,GH,0,,0,30.0,1.0
+604796,Male,62,No Education,Working,Yes,Yes,39.3,159.0,15.5,0,Ini smear +,Negative,Pvt. clini,750,Pvt. hospi,0,,0,30.0,3.0
+604990,Female,50,No Education,Non - Working,No,No,34.0,150.0,15.1,0,Ini smear +,,Pvt. docto,100,GH,0,,0,30.0,38.0
+605087,Female,56,Primary,Working,No,No,32.0,155.0,13.3,0,Ini smear +,,Pvt. clini,800,GH,0,,0,14.0,2.0
+605184,Male,26,Middle,Working,Yes,Yes,44.0,155.0,18.3,0,Ini smear +,,Pvt. docto,1500,GH,0,,0,14.0,2.0
+605281,Male,55,Primary,Working,Yes,Yes,40.0,165.0,14.7,0,Ini smear +,,GH,0,,0,,0,30.0,5.0
+700147,Male,40,Middle,Working,Yes,Yes,43.0,160.0,16.8,0,Ini smear +,Positive,GH,0,GH,0,,0,3.0,2.0
+700244,Male,31,Higher Secondary,Working,Yes,Yes,43.0,172.0,14.5,0,Missing,Positive,GH,0,Pvt. hospi,500,,0,20.0,39.0
+700341,Male,40,Middle,Non - Working,Yes,Yes,55.0,162.0,21.0,1,Ini smear +,,GH,0,,0,,0,2.0,2.0
+700438,Male,21,Secondary,Non - Working,No,No,37.0,152.0,16.0,0,Ini smear +,,Pvt. docto,500,Pvt. clini,260,Pvt. hospi,2000,3.0,5.0
+700535,Male,70,Secondary,Working,Yes,No,37.0,170.0,12.8,0,Ini smear +,,Pvt. clini,200,GH,0,,0,18.0,9.0
+700632,Female,30,Middle,Non - Working,No,No,30.0,140.0,15.3,0,Ini smear +,Negative,Tambram sanatorium,0,,0,,0,30.0,27.0
+700729,Female,45,Primary,Non - Working,No,No,40.0,150.0,17.8,1,Ini smear -,Positive,Pvt. clini,200,T.Govt,0,,0,15.0,3.0
+700826,Male,65,Primary,Working,Yes,Yes,50.0,160.0,19.5,0,Ini smear +,,Pvt. hospi,0,GH,0,,0,4.0,7.0
+700923,Male,48,Middle,Working,Yes,No,50.0,160.0,19.5,1,Ini smear +,,Pvt. docto,500,GH,0,,0,,1.0
+701020,Male,63,Primary,Working,No,Yes,74.0,145.0,35.2,1,Ini smear +,,GH,0,T.Govt,0,,0,26.0,6.0
+701311,Male,65,No Education,Working,Yes,No,51.0,166.0,18.5,0,Ini smear +,,GH,0,T.Govt,0,,0,3.0,5.0
+701408,Male,43,No Education,Working,Yes,No,52.0,165.0,19.1,1,Ini smear +,,GH,0,,0,,0,5.0,6.0
+701796,Male,70,Primary,Working,Yes,Yes,40.0,157.0,16.2,0,Ini smear +,,GH,0,,0,,0,6.0,5.0
+701893,Male,55,Secondary,Working,No,Yes,50.0,165.0,18.4,0,Ini smear +,,Pvt. hospi,1700,T.Govt,0,,0,14.0,4.0
+701990,Male,55,No Education,Working,Yes,No,52.0,165.0,19.1,0,Ini smear +,,GH,0,,0,,0,30.0,5.0
+702087,Male,38,Middle,Working,No,No,34.0,145.0,16.2,0,Ini smear +,,Pvt. docto,400,GH,0,,0,7.0,10.0
+702184,Male,59,Missing,Working,Yes,Yes,50.0,165.0,18.4,0,Ini smear +,,GH,0,,0,,0,,1.0
+702378,Female,30,Primary,Non - Working,No,Yes,32.0,145.0,15.2,0,Ini smear +,,Pvt. docto,300,PHC,0,GH,0,21.0,7.0
+702572,Male,38,Higher Secondary,Working,Yes,No,63.0,160.0,24.6,1,Ini smear +,,PHC,0,GH,0,,0,10.0,9.0
+702669,Male,48,Secondary,Working,No,No,49.0,160.0,19.1,1,Ini smear +,,Pvt. hospi,1200,PHC,0,,0,30.0,2.0
+702960,Male,38,No Education,Working,No,Yes,47.0,165.0,17.3,0,Ini smear +,,Pvt. docto,250,T.Govt,0,,0,,4.0
+703057,Female,26,Middle,Working,No,No,33.0,155.0,13.7,0,Ini smear +,,Pvt. docto,300,T.Govt,0,,0,22.0,6.0
+703348,Male,20,Graduate & Above,Working,No,No,48.0,168.0,17.0,0,Ini smear +,,Pvt. docto,0,Pvt. hospi,1000,PHC,0,7.0,3.0
+703542,Male,52,Middle,Working,No,Yes,69.0,160.0,27.0,1,Ini smear -,Positive,Pvt. docto,0,T.Govt,0,,0,11.0,7.0
+703639,Female,48,No Education,Working,No,No,50.0,148.0,22.8,1,Ini smear +,,Pvt. docto,800,GH,0,,0,7.0,1.0
+703736,Male,60,Primary,Working,Yes,Yes,44.0,165.0,16.2,0,Ini smear +,,Pvt. docto,250,T.Govt,0,,0,14.0,4.0
+703833,Male,34,Middle,Working,Yes,No,59.0,165.0,21.7,1,Ini smear +,,Pvt. docto,500,Pvt. hospi,400,T.Govt,0,30.0,2.0
+703930,Female,36,No Education,Working,No,No,37.0,148.0,16.9,0,Ini smear +,,Pvt. clini,200,PHC,0,T.Govt,0,90.0,6.0
+704027,Female,30,No Education,Non - Working,No,No,39.0,160.0,15.2,0,Ini smear +,,Pvt. docto,0,GH,0,,0,30.0,8.0
+704124,Male,64,No Education,Working,No,Yes,43.0,165.0,15.8,0,Ini smear +,,GH,0,GH,0,,0,45.0,3.0
+704221,Female,65,No Education,Working,No,No,40.0,159.0,15.8,0,Ini smear +,,T.Govt,0,GH,0,,0,10.0,8.0
+704415,Male,65,No Education,Working,No,No,55.0,166.0,20.0,1,Ini smear +,,Pvt. hospi,500,PHC,0,,0,7.0,1.0
+704512,Male,62,Primary,Working,Yes,No,49.0,168.0,17.4,1,Ini smear +,,Pvt. docto,0,GH,0,,0,30.0,3.0
+704706,Female,45,Secondary,Working,No,No,40.0,147.0,18.5,1,Ini smear -,Positive,Pvt. docto,360,Pvt. hospi,2500,PHC,0,9.0,9.0
+704900,Female,35,No Education,Working,No,No,36.0,145.0,17.1,0,Ini smear +,,Pvt. hospi,600,T.Govt,0,,0,8.0,1.0
+705094,Female,20,Secondary,Working,No,No,35.0,160.0,13.7,0,Ini smear +,,Pvt. docto,0,T.Govt,0,,0,6.0,3.0
+705191,Male,52,Secondary,Working,No,Yes,37.0,162.0,14.1,0,Ini smear +,,Pvt. docto,100,Pvt. hospi,800,PHC,0,30.0,4.0
+705288,Male,50,No Education,Working,Yes,Yes,41.3,162.0,15.7,0,Ini smear +,Negative,Pvt. docto,100,GH,0,,0,30.0,1.0
+705385,Male,57,Middle,Working,Yes,Yes,43.0,165.0,15.8,0,Ini smear +,,Pvt. docto,750,PHC,0,,0,30.0,8.0
+705482,Male,47,No Education,Working,Yes,Yes,45.0,168.0,15.9,0,Ini smear +,,Pvt. docto,100,Pvt. clini,650,PHC,0,30.0,5.0
+705579,Female,30,Primary,Working,No,No,43.0,161.0,16.6,0,Ini smear +,Positive,Pvt. docto,500,Pvt. hospi,650,GH,0,21.0,4.0
+705676,Male,63,No Education,Non - Working,Yes,No,54.8,165.0,20.1,0,Ini smear -,Positive,Pvt. hospi,600,T.Govt,0,,0,30.0,6.0
+705773,Male,57,Middle,Working,No,Yes,52.8,159.0,20.9,1,Ini smear +,Negative,Pvt. clini,260,GH,0,,0,30.0,3.0
+705870,Male,45,Primary,Working,No,Yes,47.3,154.0,19.9,0,Ini smear -,Positive,Pvt. hospi,250,GH,0,,0,60.0,7.0
+705967,Male,51,Middle,Working,No,No,57.2,157.0,23.2,1,Ini smear +,Negative,Pvt. docto,520,GH,0,,0,30.0,2.0
+706064,Female,57,No Education,Non - Working,No,No,38.4,162.0,14.6,0,Ini smear +,,Pvt. docto,350,Tambram Sanatorium,0,,0,45.0,11.0
+706161,Female,55,No Education,Non - Working,No,No,33.3,144.0,16.1,0,Ini smear -,Positive,Pvt. docto,450,Tambram Sanatorium,0,,0,60.0,9.0
+706258,Female,28,Secondary,Non - Working,No,No,49.0,155.0,20.4,1,Ini smear +,Positive,Pvt. hospi,400,T.Pvt,250,,0,30.0,3.0
+706355,Male,48,Primary,Working,No,Yes,37.0,165.0,13.6,0,Ini smear -,Positive,Pvt. docto,180,GH,0,,0,45.0,2.0
+706452,Male,67,Middle,Non - Working,No,No,46.6,169.0,16.3,0,Ini smear -,Positive,PHC,0,GH,0,,0,35.0,18.0
+706549,Female,35,No Education,Working,No,No,40.6,154.0,17.1,0,Ini smear -,Positive,Pvt. docto,320,GH,0,,0,60.0,3.0
+706646,Female,25,No Education,Non - Working,No,No,34.6,155.0,14.4,0,Ini smear -,Positive,Pvt. docto,250,T.Govt,0,,0,60.0,10.0
+706743,Female,50,No Education,Working,No,No,46.3,163.0,17.4,0,Ini smear +,,Pvt. clini,150,GH,0,,0,30.0,1.0
+706937,Female,23,Middle,Non - Working,No,No,42.2,153.0,18.0,0,Ini smear +,,Pvt. clini,150,Pvt. docto,320,Pvt. hospi,1800,60.0,4.0
+707034,Male,65,Primary,Non - Working,Yes,Yes,38.5,156.0,15.8,0,Ini smear +,,Pvt. clini,200,Pvt. hospi,450,T.Pvt,240,30.0,12.0
+707131,Female,20,Secondary,Working,No,No,39.2,152.0,17.0,0,Ini smear +,,Pvt. docto,450,Pvt. hospi,200,GH,0,30.0,6.0
+707228,Male,18,Higher Secondary,Non - Working,No,No,45.7,165.0,16.8,0,Ini smear +,Negative,Pvt. clini,200,Pvt. docto,500,GH,0,60.0,5.0
+707325,Male,69,Primary,Non - Working,No,Yes,55.4,161.0,21.4,1,Missing,Positive,Pvt. docto,150,Pvt. clini,320,GH,0,30.0,13.0
+707422,Male,65,No Education,Non - Working,No,Yes,45.4,163.0,17.1,0,Ini smear -,Positive,Pvt. clini,280,Pvt. docto,150,GH,0,30.0,1.0
+707519,Male,44,Middle,Working,Yes,No,34.2,157.0,13.9,0,Ini smear +,,GH,0,,0,,0,30.0,10.0
+707616,Female,35,Middle,Working,No,No,34.8,151.0,15.3,1,Ini smear +,,Pvt. docto,960,GH,0,,0,30.0,5.0
+707810,Female,55,Primary,Non - Working,No,No,40.9,158.0,16.4,0,Ini smear -,Positive,Pvt. docto,850,GH,0,,0,30.0,3.0
+707907,Male,45,Secondary,Working,Yes,Yes,39.1,158.0,15.7,0,Ini smear +,,Pvt. docto,850,T.Govt,0,,0,30.0,1.0
+708004,Male,32,Primary,Working,Yes,Yes,35.8,160.0,14.0,0,Ini smear +,,GH,0,,0,,0,30.0,1.0
+708101,Female,62,No Education,Non - Working,No,No,33.2,145.0,15.8,1,Ini smear -,Positive,Pvt. hospi,750,T.Govt,0,,0,30.0,4.0
+708295,Male,60,Primary,Working,Yes,Yes,45.0,167.0,16.1,1,Ini smear +,,Pvt. docto,150,GH,0,,0,30.0,2.0
+708489,Male,60,Primary,Working,No,No,51.0,160.0,19.9,1,Ini smear +,,Pvt. clini,100,Pvt. hospi,9000,,0,30.0,3.0
+708586,Female,25,Secondary,Working,No,No,40.0,155.0,16.6,0,Ini smear +,,Pvt. clini,170,Pvt. hospi,3500,,0,30.0,3.0
+800154,Male,63,No Education,Non - Working,No,No,65.0,163.0,24.5,1,Ini smear +,,T.Pvt,500,PHC,0,,0,11.0,22.0
+800348,Male,72,No Education,Non - Working,No,No,52.0,168.0,18.4,0,Ini smear +,Positive,Pvt. hospi,2500,PHC,0,,0,6.0,15.0
+800445,Female,34,Higher Secondary,Non - Working,No,No,50.0,165.0,18.4,0,Ini smear +,,Pvt. clini,750,Tambram Sanatorium,0,,0,12.0,20.0
+800542,Male,65,Primary,Working,No,No,35.0,160.0,13.7,0,Ini smear +,Positive,Pvt. clini,400,GH,0,,0,120.0,4.0
+800639,Male,65,Primary,Working,Yes,Yes,50.0,165.0,18.4,0,Ini smear +,Positive,Pvt. hospi,300,Tambram Sanatorium,0,GH,0,26.0,13.0
+800736,Male,67,Primary,Non - Working,No,No,55.0,165.0,20.2,0,Ini smear -,Positive,Pvt. hospi,250,T.Govt,0,,0,8.0,30.0
+800833,Male,44,Middle,Working,Yes,Yes,54.0,172.0,18.3,0,Ini smear +,Negative,T.Govt,0,,0,,0,5.0,10.0
+800930,Male,71,Primary,Non - Working,No,No,50.0,165.0,18.4,0,Ini smear +,,T.Govt,0,,0,,0,7.0,11.0
+801221,Male,46,No Education,Working,No,No,52.0,165.0,19.1,0,Ini smear +,Positive,GH,0,,0,,0,7.0,20.0
+801415,Male,55,Middle,Non - Working,Yes,No,40.0,165.0,14.7,0,Ini smear +,Positive,Pvt. docto,750,PHC,0,,0,7.0,10.0
+801512,Female,40,No Education,Working,No,No,46.0,168.0,16.3,0,Ini smear +,,GH,0,,0,,0,7.0,3.0
+801609,Female,49,No Education,Working,No,No,34.0,165.0,12.5,0,Ini smear +,Positive,Pvt. docto,350,GH,0,GH,0,21.0,8.0
+801706,Male,44,Primary,Non - Working,No,Yes,44.0,168.0,15.6,0,Ini smear -,Positive,T.Govt,0,,0,,0,6.0,16.0
+801803,Female,45,No Education,Working,No,No,43.0,160.0,16.8,0,Ini smear -,Positive,T.Govt,0,,0,,0,7.0,8.0
+802094,Male,52,Primary,Working,Yes,Yes,47.0,165.0,17.3,0,Ini smear +,,T.Govt,0,,0,,0,6.0,5.0
+802191,Male,43,Secondary,Working,Yes,Yes,42.0,165.0,15.4,1,Ini smear +,,Pvt. hospi,300,PHC,0,,0,7.0,5.0
+802288,Male,25,Middle,Non - Working,No,No,45.0,167.0,16.1,0,Ini smear +,Positive,Pvt. docto,450,T.Govt,0,,0,5.0,9.0
+802676,Male,42,Middle,Working,Yes,Yes,55.0,168.0,19.5,0,Ini smear +,Positive,Tambram sanatorium,0,,0,,0,6.0,15.0
+802773,Male,53,Primary,Working,Yes,Yes,38.0,165.0,14.0,0,Ini smear +,,Pvt. hospi,750,Tambram Sanatorium,0,,0,7.0,10.0
+802870,Male,60,Primary,Non - Working,Yes,Yes,39.0,165.0,14.3,0,Ini smear +,Positive,Pvt. docto,800,T.Govt,0,,0,6.0,8.0
+802967,Male,42,Middle,Working,Yes,Yes,49.0,165.0,18.0,0,Ini smear +,,GH,0,,0,,0,42.0,4.0
+803161,Male,60,Higher Secondary,Working,Yes,Yes,60.0,170.0,20.8,0,Ini smear +,,GH,0,,0,,0,3.0,12.0
+803355,Male,55,Middle,Non - Working,Yes,Yes,49.0,163.0,18.4,1,Ini smear +,Positive,Pvt. docto,250,T.Pvt,750,T.Govt,0,4.0,4.0
+803452,Male,35,No Education,Working,No,No,48.0,165.0,17.6,1,Ini smear -,Positive,Pvt. hospi,450,Tambram Sanatorium,0,,0,7.0,7.0
+803549,Male,55,Primary,Non - Working,Yes,Yes,45.0,168.0,15.9,0,Ini smear +,,Pvt. clini,0,PHC,0,,0,7.0,2.0
+803646,Male,48,No Education,Working,Yes,Yes,63.0,168.0,22.3,0,Ini smear +,,Pvt. clini,0,Tambram Sanatorium,0,,0,20.0,4.0
+803743,Male,50,No Education,Working,No,No,58.2,168.0,20.6,0,Ini smear -,Positive,Pvt. clini,250,T.Govt,0,,0,9.0,4.0
+803840,Male,42,No Education,Working,Yes,Yes,42.0,170.0,14.5,0,Ini smear +,,Pvt. docto,80,PHC,0,,0,14.0,2.0
+803937,Male,41,Secondary,Working,No,Yes,50.0,168.0,17.7,0,Ini smear +,,Pvt. docto,600,T.Pvt,1000,PHC,0,21.0,4.0
+804034,Male,60,Middle,Working,No,No,34.0,166.0,12.3,0,Ini smear +,,Pvt. clini,340,T.Govt,0,,0,7.0,3.0
+804131,Male,69,Secondary,Non - Working,No,No,38.0,162.0,14.5,0,Ini smear +,Negative,Pvt. clini,350,T.Govt,0,,0,14.0,5.0
+804228,Female,60,No Education,Working,No,No,41.0,160.0,16.0,0,Ini smear -,Positive,Pvt. clini,0,Pvt. hospi,450,PHC,0,15.0,13.0
+804325,Male,65,No Education,Non - Working,No,No,37.0,163.0,13.9,0,Ini smear +,,PHC,0,GH,0,,0,14.0,2.0
+804422,Male,38,Primary,Working,Yes,Yes,40.0,156.0,16.4,1,Ini smear +,,Pvt. clini,0,PHC,0,,0,14.0,3.0
+804519,Female,55,No Education,Working,No,No,51.0,159.0,20.2,1,Ini smear +,,Pvt. clini,0,PHC,0,,0,20.0,5.0
+804713,Male,59,Secondary,Non - Working,No,No,54.0,168.0,19.1,1,Ini smear +,,Pvt. hospi,360,T.Govt,0,,0,9.0,7.0
+804810,Male,49,Primary,Working,Yes,Yes,40.0,168.0,14.2,0,Ini smear -,Positive,GH,0,T.Govt,500,,0,31.0,34.0
+805004,Male,57,Middle,Non - Working,Yes,No,58.0,167.0,20.8,1,Ini smear +,,Pvt. clini,300,T.Govt,0,,0,7.0,11.0
+805101,Female,21,Secondary,Working,No,No,31.0,166.0,11.2,0,Ini smear +,Positive,Pvt. docto,600,GH,0,,0,20.0,5.0
+805295,Male,49,Middle,Working,No,No,42.0,169.0,14.7,1,Missing,Positive,Pvt. clini,0,Pvt. hospi,850,PHC,0,19.0,4.0
+805489,Male,54,No Education,Non - Working,No,No,50.0,163.0,18.8,0,Ini smear +,,Pvt. docto,750,T.Govt,0,,0,33.0,2.0
+805586,Male,32,Middle,Working,No,No,53.0,170.0,18.3,0,Ini smear -,Positive,Pvt. clini,350,T.Govt,0,,0,3.0,4.0
+805683,Male,42,Middle,Working,No,No,69.0,169.0,24.2,1,Ini smear -,Positive,Pvt. clini,300,Pvt. hospi,750,GH,0,9.0,3.0
+805780,Male,57,Secondary,Working,No,No,48.0,165.0,17.6,0,Ini smear +,,Pvt. clini,250,PHC,0,,0,4.0,5.0
+805877,Male,49,Primary,Working,No,No,50.0,160.0,19.5,1,Ini smear +,,Pvt. docto,150,Pvt. hospi,400,PHC,0,21.0,3.0
+805974,Female,30,Graduate,Working,Yes,No,43.0,168.0,15.2,0,Ini smear -,Positive,Pvt. clini,150,Tambram Sanatorium,0,,0,26.0,11.0
+806071,Male,67,No Education,Non - Working,Yes,No,39.0,163.0,14.7,0,Ini smear +,Negative,Pvt. clini,100,GH,500,,0,8.0,6.0
+806168,Male,65,Primary,Non - Working,Yes,Yes,37.0,163.0,13.9,0,Ini smear -,Positive,Pvt. clini,150,GH,0,,0,30.0,15.0
+806265,Female,19,Graduate,Working,No,No,48.0,166.0,17.4,0,Ini smear +,,Pvt. clini,1200,Pvt. clini,550,PHC,0,14.0,4.0
+806362,Female,37,Middle,Working,No,No,42.0,147.0,19.4,0,Ini smear -,Positive,T.Govt,0,Pvt. hospi,880,PHC,0,9.0,2.0
+806556,Male,56,No Education,Working,Yes,Yes,36.0,168.0,12.8,0,Ini smear +,Positive,Pvt. hospi,350,Tambram Sanatorium,0,,0,17.0,2.0
+806653,Male,57,Middle,Working,Yes,Yes,44.0,159.0,17.4,0,Ini smear +,,PHC,0,,0,,0,7.0,15.0
+806750,Male,21,Secondary,Working,Yes,Yes,54.0,169.0,18.9,0,Ini smear -,Positive,GH,0,,0,,0,7.0,5.0
+806944,Male,27,Primary,Working,Yes,No,40.7,169.0,14.3,1,Ini smear +,Positive,Pvt. docto,700,Tambram Sanatorium,0,,0,15.0,1.0
+807041,Male,30,Secondary,Working,Yes,Yes,60.0,159.0,23.7,0,Ini smear +,,Pvt. clini,150,GH,0,,0,7.0,2.0
+807138,Male,29,Middle,Working,No,No,39.8,156.0,16.4,0,Ini smear +,,Pvt. clini,150,Pvt. clini,80,PHC,0,5.0,7.0
+807235,Male,20,Middle,Working,No,No,49.0,168.0,17.4,0,Ini smear +,,GH,0,GH,0,,0,18.0,8.0
+807332,Male,60,No Education,Working,Yes,Yes,45.0,168.0,15.9,0,Ini smear -,Positive,Pvt. docto,550,T.Govt,0,,0,6.0,6.0
+807429,Male,64,Primary,Working,Yes,Yes,43.0,163.0,16.2,1,Ini smear -,Positive,Pvt. docto,350,GH,0,,0,7.0,3.0
+807526,Male,67,Primary,Non - Working,Yes,Yes,49.0,155.0,20.4,0,Ini smear +,,Pvt. docto,450,PHC,0,,0,30.0,5.0
+807623,Male,58,Primary,Non - Working,Yes,Yes,37.0,163.0,13.9,1,Ini smear +,Positive,Pvt. clini,350,GH,500,,0,11.0,1.0
+807720,Male,60,Middle,Working,Yes,Yes,64.0,164.0,23.8,1,Ini smear -,Positive,GH,500,T.Govt,0,,0,17.0,24.0
+807817,Male,55,No Education,Working,Yes,Yes,31.0,167.0,11.1,0,Ini smear +,,T.Govt,0,GH,0,,0,30.0,4.0
+808011,Male,50,Secondary,Working,No,No,62.2,165.0,22.8,1,Ini smear +,,Pvt. clini,450,Pvt. hospi,900,Pvt. hospi,1500,66.0,3.0
+808108,Male,68,No Education,Non - Working,Yes,Yes,34.6,148.0,15.8,0,Ini smear +,,PHC,0,GH,0,,0,30.0,18.0
+808205,Male,45,No Education,Working,Yes,No,41.0,163.0,15.4,1,Ini smear +,Negative,Pvt. clini,450,PHC,0,GH,0,30.0,4.0
+808302,Female,30,No Education,Working,No,No,34.0,163.0,12.8,0,Ini smear +,,Pvt. clini,150,Pvt. hospi,350,T.Govt,0,8.0,11.0
+808496,Male,40,Primary,Working,No,No,43.0,162.0,16.4,1,Ini smear +,,Pvt. clini,350,Pvt. hospi,600,Tambram Sanatorium,0,25.0,12.0
+808593,Male,36,Primary,Working,Yes,Yes,47.1,160.0,18.4,0,Ini smear +,,Pvt. hospi,750,PHC,0,,0,6.0,4.0
+808690,Male,35,Secondary,Working,Yes,No,55.0,168.0,19.5,1,Ini smear +,,Pvt. clini,240,Tambram Sanatorium,0,,0,30.0,8.0
+808787,Male,47,Middle,Working,Yes,No,46.5,168.0,16.5,0,Ini smear +,,Pvt. clini,500,GH,0,,0,30.0,3.0
+808884,Male,41,Middle,Working,Yes,No,35.0,168.0,12.4,0,Ini smear +,Positive,GH,0,T.Govt,0,,0,30.0,0.0
+808981,Male,49,Primary,Working,No,No,45.0,169.0,15.8,0,Ini smear +,Negative,Pvt. docto,320,GH,0,,0,30.0,10.0
+809078,Male,48,Middle,Working,Yes,No,47.0,159.0,18.6,1,Ini smear +,,T.Govt,500,Pvt. docto,100,GH,0,18.0,1.0
+809175,Male,31,Higher Secondary,Working,Yes,No,58.4,165.0,21.5,1,Ini smear +,,Pvt. docto,4000,PHC,0,,0,30.0,3.0
+809272,Male,52,Primary,Working,Yes,Yes,48.1,167.0,17.2,0,Ini smear +,,Pvt. hospi,200,T.Govt,0,,0,30.0,5.0
+809369,Male,63,Primary,Working,Yes,Yes,32.0,154.0,13.5,0,Ini smear +,,Pvt. docto,4000,GH,0,,0,30.0,1.0
+900258,Female,55,Middle,Non - Working,No,No,38.0,151.0,16.7,0,Ini smear +,,GH,0,,0,,0,6.0,4.0
+900355,Male,57,Middle,Working,No,No,45.0,168.0,15.9,0,Ini smear +,,PHC,0,GH,0,,0,60.0,6.0
+900452,Male,38,Primary,Working,No,No,52.0,168.0,18.4,0,Ini smear +,,GH,0,,0,,0,14.0,0.0
+900549,Female,58,No Education,Non - Working,No,No,39.0,155.0,16.2,1,Ini smear +,,PHC,0,GH,0,,0,4.0,4.0
+900646,Male,51,Secondary,Working,Yes,No,41.0,160.0,16.0,0,Ini smear +,,GH,0,,0,,0,3.0,4.0
+900743,Male,50,No Education,Working,No,No,43.0,158.0,17.2,0,Ini smear +,,PHC,0,GH,0,,0,30.0,1.0
+900840,Male,61,Primary,Working,No,No,53.0,165.0,19.5,0,Ini smear +,,Pvt. clini,200,GH,0,,0,62.0,1.0
+900937,Male,65,No Education,Non - Working,No,No,44.0,165.0,16.2,0,Missing,Positive,Pvt. docto,50,GH,0,,0,21.0,5.0
+901034,Male,35,Secondary,Working,No,No,58.0,160.0,22.7,0,Ini smear +,,Pvt. docto,150,GH,0,,0,21.0,10.0
+901131,Male,39,Secondary,Working,No,No,42.0,158.0,16.8,0,Ini smear +,,GH,0,,0,,0,2.0,13.0
+901228,Male,52,Primary,Non - Working,No,No,38.0,164.0,14.1,0,Ini smear +,,GH,0,,0,,0,10.0,4.0
+901422,Male,37,Middle,Working,No,Yes,35.0,165.0,12.9,0,Ini smear +,,Pvt. clini,1300,T.Govt,0,,0,8.0,6.0
+901519,Male,38,Middle,Working,No,No,41.0,165.0,15.1,0,Ini smear +,,GH,0,,0,,0,2.0,3.0
+901713,Female,55,Primary,Non - Working,No,No,38.0,154.0,16.0,0,Ini smear +,,Pvt. docto,120,GH,0,,0,90.0,6.0
+901810,Male,60,Primary,Non - Working,No,No,40.0,170.0,13.8,0,Ini smear +,,Pvt. docto,550,Pvt. hospi,1350,PHC,0,6.0,0.0
+901907,Male,34,Primary,Working,No,No,47.0,168.0,16.7,0,Ini smear +,,GH,0,,0,,0,5.0,2.0
+902004,Female,38,Primary,Non - Working,No,No,47.0,137.0,25.0,0,Ini smear +,,T.Govt,0,,0,,0,30.0,4.0
+902101,Male,65,Middle,Working,No,No,58.0,156.0,23.8,0,Ini smear +,,PHC,0,GH,0,,0,3.0,12.0
+902295,Male,23,Higher Secondary,Non - Working,Yes,Yes,47.0,171.0,16.1,0,Ini smear +,,GH,0,,0,,0,3.0,6.0
+902392,Female,40,Middle,Working,No,No,41.0,160.0,16.0,0,Ini smear +,,GH,0,Tambram Sanatorium,150,,0,5.0,7.0
+902683,Male,56,Middle,Non - Working,No,No,40.0,155.0,16.6,0,Ini smear +,,Pvt. docto,0,T.Govt,0,,0,21.0,5.0
+902780,Male,21,Secondary,Working,No,No,44.0,155.0,18.3,0,Ini smear +,Negative,GH,0,,0,,0,3.0,6.0
+902877,Male,57,Secondary,Non - Working,No,No,33.0,155.0,13.7,0,Ini smear +,,Pvt. hospi,250,T.Govt,0,,0,5.0,5.0
+902974,Male,33,Primary,Working,No,No,40.0,160.0,15.6,0,Missing,Positive,GH,0,,0,,0,5.0,6.0
+903071,Male,23,Graduate,Working,No,No,45.0,145.0,21.4,0,Ini smear +,,Pvt. hospi,300,GH,0,,0,21.0,1.0
+903168,Male,50,Middle,Non - Working,No,No,41.0,154.0,17.3,0,Ini smear +,,Pvt. docto,0,T.Govt,0,,0,7.0,3.0
+903265,Male,53,Middle,Working,No,Yes,38.0,164.0,14.1,0,Ini smear +,,Tambram sanatorium,0,,0,,0,15.0,10.0
+903362,Male,60,Primary,Non - Working,No,No,48.0,168.0,17.0,0,Ini smear -,Positive,Tambram sanatorium,0,,0,,0,14.0,15.0
+903459,Male,51,Primary,Working,No,Yes,42.0,155.0,17.5,0,Ini smear +,,Pvt. docto,100,GH,0,,0,21.0,2.0
+903556,Male,66,Secondary,Working,No,No,40.0,165.0,14.7,0,Ini smear -,Positive,Pvt. docto,50,Tambram Sanatorium,0,,0,4.0,11.0
+903653,Female,45,Middle,Non - Working,No,No,50.0,158.0,20.0,0,Ini smear -,Positive,T.Govt,500,,0,,0,3.0,16.0
+903750,Male,35,No Education,Working,No,No,47.0,158.0,18.8,0,Ini smear +,,PHC,0,GH,0,,0,10.0,9.0
+903847,Male,49,Middle,Working,No,No,48.0,166.0,17.4,0,Ini smear +,,PHC,0,GH,0,,0,11.0,4.0
+903944,Male,23,Primary,Non - Working,No,No,38.0,148.0,17.3,0,Ini smear +,,Pvt. clini,900,GH,0,,0,6.0,6.0
+904041,Male,68,Middle,Working,No,No,46.0,174.0,15.2,0,Ini smear +,,PHC,0,,0,,0,3.0,9.0
+904138,Female,28,Secondary,Non - Working,No,No,43.0,157.0,17.4,0,Ini smear -,Positive,PHC,0,GH,0,,0,5.0,5.0
+904235,Male,40,Middle,Non - Working,No,No,46.0,169.0,16.1,0,Ini smear +,Positive,Pvt. hospi,150,T.Govt,0,,0,7.0,4.0
+904332,Male,36,Primary,Working,No,No,46.0,160.0,18.0,0,Ini smear +,,GH,0,,0,,0,15.0,4.0
+904429,Male,55,No Education,Working,No,Yes,44.7,147.0,20.7,0,Ini smear +,,GH,0,,0,,0,15.0,4.0
+904526,Male,38,Middle,Working,Yes,Yes,45.0,170.0,15.6,0,Ini smear +,,PHC,0,PHC,0,,0,4.0,7.0
+904623,Male,21,Secondary,Working,No,Yes,39.0,164.5,14.4,0,Ini smear +,,PHC,0,Tambram Sanatorium,0,,0,5.0,2.0
+904720,Male,18,Higher Secondary,Non - Working,No,No,43.0,176.0,13.9,0,Ini smear +,,GH,0,T.Pvt,5000,GH,0,9.0,2.0
+904817,Male,60,Secondary,Working,No,Yes,36.0,157.0,14.6,0,Ini smear +,,PHC,0,,0,,0,10.0,21.0
+904914,Male,52,Middle,Working,No,Yes,43.0,166.0,15.6,0,Ini smear -,Positive,PHC,0,Pvt. hospi,200,,0,15.0,3.0
+905011,Male,58,Middle,Working,No,No,58.0,166.0,21.0,1,Ini smear +,,GH,0,Pvt. hospi,4500,PHC,0,30.0,14.0
+905108,Male,58,Middle,Non - Working,Yes,Yes,36.2,156.0,14.9,0,Ini smear +,,GH,0,,0,,0,14.0,0.0
+905205,Male,60,No Education,Working,Yes,Yes,44.0,164.0,16.4,1,Ini smear -,Positive,GH,0,,0,,0,14.0,6.0
+905302,Male,50,Middle,Working,Yes,Yes,62.0,170.0,21.5,0,Ini smear +,,Pvt. docto,200,GH,0,,0,6.0,2.0
+905496,Male,50,No Education,Working,Yes,Yes,41.0,168.0,14.5,0,Ini smear +,,Pvt. clini,800,PHC,0,,0,7.0,20.0
+905593,Male,26,Secondary,Working,Yes,No,46.0,172.0,15.5,0,Ini smear +,,Pvt. docto,500,Pvt. hospi,1300,GH,0,90.0,7.0
+905787,Female,38,Middle,Working,No,No,42.0,155.0,17.5,0,Ini smear +,Negative,GH,0,Pvt. hospi,1000,,0,30.0,10.0
+905884,Male,25,Middle,Working,Yes,No,38.2,162.0,14.6,0,Ini smear +,,Pvt. docto,8000,GH,0,,0,90.0,1.0
+1000265,Male,59,Middle,Working,Yes,Yes,47.0,168.0,16.7,0,Ini smear +,Positive,Pvt. hospi,0,GH,0,T.Govt,0,30.0,2.0
+1000362,Female,40,Primary,Working,No,No,32.0,135.0,17.6,0,Ini smear -,Positive,Pvt. docto,300,Pvt. docto,0,Tambram Sanatorium,0,90.0,11.0
+1000459,Male,67,Primary,Working,Yes,Yes,56.0,165.0,20.6,0,Ini smear -,Positive,GH,0,GH,0,,0,60.0,4.0
+1000556,Female,38,Primary,Working,No,No,39.0,160.0,15.2,0,Ini smear +,,Pvt. docto,400,GH,0,,0,30.0,3.0
+1000653,Male,41,Primary,Working,No,No,50.0,162.0,19.1,1,Ini smear +,Negative,Pvt. docto,100,Pvt. hospi,450,GH,0,60.0,1.0
+1000944,Male,50,Primary,Working,No,No,48.0,152.0,20.8,1,Ini smear +,,Pvt. docto,0,GH,0,,0,30.0,7.0
+1001041,Male,55,Primary,Non - Working,No,No,39.0,152.0,16.9,0,Ini smear +,Negative,GH,0,,0,,0,4.0,1.0
+1001138,Male,48,Secondary,Working,No,No,42.0,165.0,15.4,1,Ini smear +,,Pvt. docto,150,GH,0,,0,14.0,13.0
+1001235,Female,65,No Education,Working,No,No,35.0,152.0,15.1,0,Ini smear +,Negative,Pvt. clini,500,PHC,0,GH,0,30.0,5.0
+1001332,Male,57,Middle,Working,No,No,42.0,149.0,18.9,0,Ini smear +,,Pvt. docto,500,GH,0,,0,4.0,8.0
+1001526,Male,70,Primary,Non - Working,No,No,35.0,150.0,15.6,0,Ini smear +,Positive,GH,0,Pvt. docto,50,PHC,0,30.0,4.0
+1001623,Male,37,Secondary,Working,No,No,36.0,158.0,14.4,1,Ini smear +,Positive,Pvt. hospi,5000,GH,0,,0,20.0,2.0
+1001720,Male,51,Primary,Working,No,No,35.0,145.0,16.6,1,Ini smear +,Negative,GH,0,,0,,0,30.0,1.0
+1001817,Male,47,Secondary,Working,Yes,No,55.0,165.0,20.2,1,Ini smear +,Negative,Pvt. docto,1000,,0,,0,15.0,16.0
+1001914,Male,58,Primary,Working,No,No,40.0,155.0,16.6,0,Ini smear +,Positive,Pvt. docto,100,GH,0,,0,30.0,2.0
+1002011,Female,45,No Education,Non - Working,No,No,48.0,152.0,20.8,0,Ini smear +,Negative,Pvt. docto,0,Tambram Sanatorium,0,,0,90.0,16.0
+1002108,Male,60,Secondary,Working,No,No,58.0,170.0,20.1,1,Ini smear +,Negative,Tambram sanatorium,0,,0,,0,30.0,15.0
+1002205,Male,59,Primary,Working,No,No,73.0,166.0,26.5,1,Ini smear +,,Pvt. docto,900,GH,0,,0,30.0,2.0
+1002302,Male,65,No Education,Non - Working,No,Yes,58.0,172.0,19.6,0,Ini smear +,,Pvt. docto,0,GH,0,,0,60.0,5.0
+1002496,Male,59,Secondary,Working,No,No,47.0,163.0,17.7,0,Ini smear +,,Pvt. docto,700,PHC,0,,0,60.0,13.0
+1002593,Male,45,No Education,Non - Working,No,No,47.0,166.0,17.1,0,Ini smear +,,Pvt. clini,0,GH,0,,0,20.0,2.0
+1002690,Male,27,Middle,Working,No,No,67.0,155.0,27.9,0,Ini smear +,Negative,Pvt. clini,600,GH,0,,0,30.0,3.0
+1002787,Male,54,Secondary,Working,No,No,51.0,152.0,22.1,1,Ini smear +,Negative,Pvt. clini,0,Pvt. hospi,650,PHC,0,30.0,3.0
+1002884,Male,60,Middle,Working,No,No,45.0,167.0,16.1,0,Ini smear +,Negative,GH,0,Pvt. hospi,300,PHC,0,30.0,3.0
+1002981,Male,45,Primary,Working,No,No,59.0,165.0,21.7,1,Ini smear +,,Pvt. clini,300,PHC,0,,0,60.0,7.0
+1003078,Male,33,Secondary,Working,Yes,No,50.0,165.0,18.4,0,Ini smear -,Positive,Pvt. docto,0,T.Govt,0,,0,30.0,9.0
+1003175,Male,37,No Education,Working,Yes,No,40.0,170.0,13.8,0,Ini smear +,Negative,Pvt. docto,120,GH,0,,0,30.0,3.0
+1003272,Male,25,Graduate & Above,Working,No,No,38.0,175.0,12.4,0,Ini smear +,,Pvt. clini,300,GH,0,,0,15.0,4.0
+1003369,Female,21,Higher Secondary,Working,No,No,32.0,145.0,15.2,0,Ini smear -,Positive,Pvt. hospi,3000,GH,0,,0,30.0,14.0
+1003466,Male,65,Middle,Working,No,Yes,36.0,162.0,13.7,0,Ini smear +,,Pvt. docto,300,GH,0,,0,20.0,1.0
+1003563,Male,65,Primary,Working,Yes,Yes,55.0,170.0,19.0,1,Ini smear +,,Pvt. docto,500,GH,0,,0,20.0,2.0
+1003757,Male,44,Middle,Working,No,No,70.0,166.0,25.4,0,Ini smear -,Positive,Other,2000,GH,0,,0,30.0,14.0
+1003854,Male,54,No Education,Non - Working,No,No,62.0,170.0,21.5,1,Ini smear +,,Pvt. hospi,100,T.Govt,0,,0,4.0,20.0
+1003951,Male,55,Primary,Working,No,No,36.0,162.0,13.7,0,Ini smear +,Negative,GH,0,Pvt. docto,500,GH,0,30.0,6.0
+1004048,Female,45,No Education,Working,Yes,No,45.0,137.0,24.0,0,Ini smear +,Negative,Pvt. hospi,700,GH,0,,0,20.0,7.0
+1004145,Female,38,No Education,Non - Working,No,No,40.0,155.0,16.6,0,Ini smear +,,Pvt. clini,100,GH,0,,0,20.0,3.0
+1004242,Male,35,Secondary,Working,No,No,38.0,165.0,14.0,0,Ini smear -,Positive,GH,0,Tambram Sanatorium,0,,0,20.0,5.0
+1004339,Male,49,Middle,Working,No,No,49.0,157.0,19.9,1,Ini smear +,,Pvt. clini,500,T.Govt,0,,0,30.0,5.0
+1004436,Female,48,Primary,Non - Working,No,No,44.4,139.0,23.0,1,Ini smear +,,Pvt. docto,300,Pvt. clini,250,GH,0,30.0,4.0
+1004533,Female,20,Primary,Non - Working,No,No,45.0,159.0,17.8,0,Ini smear +,,GH,0,T.Govt,0,,0,30.0,6.0
+1004630,Male,22,Secondary,Working,No,Yes,39.5,155.0,16.4,0,Ini smear +,Negative,Pvt. docto,500,T.Govt,0,,0,30.0,2.0
+1004727,Male,67,Secondary,Non - Working,No,Yes,50.9,167.0,18.3,1,Ini smear +,Negative,Pvt. clini,500,Tambram Sanatorium,0,,0,30.0,3.0
+1004824,Male,40,No Education,Working,Yes,No,33.0,165.0,12.1,0,Ini smear +,,GH,0,,0,,0,30.0,6.0
+1004921,Male,30,Secondary,Working,Yes,Yes,36.2,153.0,15.5,0,Ini smear +,,PHC,0,,0,,0,30.0,4.0
+1005018,Female,21,Higher Secondary,Non - Working,No,No,41.2,151.0,18.1,0,Ini smear +,Positive,Pvt. hospi,250,T.Govt,0,,0,30.0,4.0
+1005115,Male,30,Middle,Working,Yes,No,76.5,168.0,27.1,0,Ini smear +,,Pvt. clini,120,PHC,0,,0,30.0,1.0
+1005212,Male,38,Primary,Working,Yes,Yes,41.0,170.0,14.2,0,Ini smear +,,Pvt. clini,250,GH,0,,0,30.0,1.0
+1005309,Female,52,Primary,Non - Working,No,No,32.0,151.0,14.0,0,Ini smear +,Negative,Pvt. docto,400,GH,0,,0,30.0,5.0
+1005406,Male,53,Secondary,Working,Yes,No,62.4,163.0,23.5,1,Ini smear +,,Pvt. docto,500,T.Pvt,2500,,0,30.0,7.0
+1005600,Male,63,Middle,Working,Yes,No,57.0,163.0,21.5,1,Ini smear +,Positive,Pvt. docto,2000,Pvt. hospi,3000,,0,30.0,7.0
+1005794,Female,20,Higher Secondary,Non - Working,No,No,32.0,152.0,13.9,0,Ini smear +,,Pvt. docto,1000,Pvt. clini,120,Pvt. hospi,3000,30.0,17.0
+1005891,Male,65,Primary,Working,Yes,Yes,48.0,155.0,20.0,0,Ini smear -,Positive,Pvt. docto,700,Tambram Sanatorium,0,,0,30.0,9.0
+1005988,Male,32,Middle,Working,Yes,Yes,34.3,152.0,14.8,0,Ini smear +,,GH,0,,0,,0,30.0,5.0
+1006085,Male,40,Secondary,Working,Yes,Yes,40.0,165.0,14.7,0,Ini smear +,,GH,0,,0,,0,60.0,3.0
+1006182,Male,26,Primary,Working,Yes,No,32.3,169.0,11.3,0,Ini smear +,,Pvt. hospi,2500,,0,,0,90.0,41.0
+1006279,Male,56,Secondary,Working,No,No,55.1,170.0,19.1,0,Missing,Positive,Pvt. docto,50,GH,0,,0,30.0,5.0
+1006570,Female,45,No Education,Non - Working,No,No,45.0,150.0,20.0,0,Ini smear +,Positive,Pvt. docto,350,GH,0,,0,30.0,13.0
+1006667,Male,66,Secondary,Non - Working,Yes,No,50.0,166.0,18.1,1,Ini smear +,,Pvt. clini,250,GH,0,,0,5.0,3.0
+1006764,Male,60,Primary,Working,Yes,No,43.0,159.0,17.0,0,Ini smear +,,GH,0,,0,,0,7.0,3.0
+1006958,Male,69,Middle,Working,No,Yes,40.0,158.0,16.0,0,Ini smear +,,Pvt. hospi,650,GH,0,,0,30.0,2.0
+1100175,Male,43,Middle,Working,Yes,Yes,49.7,162.0,18.9,0,Ini smear +,,Pvt. hospi,7000,PHC,0,GH,0,7.0,98.0
+1100272,Female,40,No Education,Working,No,No,53.7,156.0,22.1,0,Ini smear +,,Pvt. docto,3000,GH,0,,0,21.0,4.0
+1100466,Male,62,Primary,Working,Yes,Yes,42.1,157.0,17.1,0,Ini smear +,,GH,0,,0,,0,5.0,1.0
+1100563,Male,68,No Education,Working,Yes,Yes,45.1,159.0,17.8,1,Ini smear +,,GH,0,,0,,0,9.0,8.0
+1100660,Female,60,No Education,Working,No,No,49.0,158.0,19.6,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,14.0,6.0
+1100757,Male,55,Primary,Working,Yes,Yes,48.0,168.0,17.0,0,Ini smear +,,GH,0,,0,,0,1.0,2.0
+1100854,Male,56,Middle,Working,Yes,Yes,45.6,165.0,16.7,0,Ini smear -,Positive,GH,0,,0,,0,8.0,6.0
+1100951,Male,45,Middle,Working,Yes,Yes,37.6,162.0,14.3,0,Ini smear +,,GH,0,,0,,0,1.0,3.0
+1101048,Female,65,No Education,Working,No,No,33.2,158.0,13.3,0,Ini smear +,,Tambram sanatorium,0,GH,0,,0,14.0,8.0
+1101145,Male,52,No Education,Working,Yes,Yes,45.6,165.0,16.7,0,Ini smear +,,GH,0,,0,,0,42.0,3.0
+1101242,Female,38,Primary,Working,No,No,42.0,163.0,15.8,0,Ini smear +,,Tambram sanatorium,0,,0,,0,90.0,9.0
+1101339,Male,69,No Education,Working,Yes,Yes,40.9,167.0,14.7,0,Ini smear +,,Pvt. clini,200,GH,0,,0,15.0,2.0
+1101533,Male,65,No Education,Working,Yes,Yes,45.0,167.0,16.1,0,Ini smear -,,Pvt. hospi,800,Tambram Sanatorium,0,,0,40.0,36.0
+1101630,Male,51,Middle,Working,Yes,No,66.0,169.0,23.1,1,Ini smear +,,Pvt. hospi,1500,Pvt. hospi,1700,GH,0,64.0,5.0
+1101824,Male,45,No Education,Working,Yes,No,45.0,168.0,15.9,0,Ini smear +,,GH,0,Other,0,Tambram Sanatorium,0,60.0,11.0
+1102018,Male,38,No Education,Working,Yes,Yes,45.0,165.0,16.5,0,Ini smear +,,Pvt. clini,700,GH,0,,0,30.0,4.0
+1102115,Male,48,No Education,Working,Yes,Yes,48.0,177.0,15.3,0,Ini smear +,,GH,0,,0,,0,30.0,9.0
+1102309,Male,55,No Education,Working,Yes,Yes,35.0,158.0,14.0,0,Ini smear +,,GH,0,,0,,0,60.0,8.0
+1102406,Female,25,Primary,Non - Working,No,No,32.0,156.0,13.1,0,Ini smear -,,Pvt. hospi,850,Pvt. hospi,500,PHC,0,120.0,18.0
+1102503,Male,50,No Education,Working,Yes,Yes,34.0,154.0,14.3,0,Ini smear +,Positive,Pvt. clini,800,Pvt. docto,300,Tambram Sanatorium,0,90.0,15.0
+1102600,Male,60,No Education,Working,Yes,No,40.0,157.0,16.2,0,Ini smear -,Positive,GH,0,Tambram Sanatorium,0,,0,90.0,26.0
+1102988,Male,60,Primary,Working,Yes,Yes,48.0,165.0,17.6,0,Ini smear +,,Pvt. docto,500,Tambram Sanatorium,0,,0,30.0,8.0
+1103085,Male,57,Primary,Working,Yes,No,48.0,165.0,17.6,1,Ini smear +,,Pvt. hospi,400,GH,0,,0,120.0,14.0
+1103182,Male,57,Primary,Working,Yes,Yes,59.0,163.0,22.2,1,Ini smear +,,Pvt. docto,600,GH,0,,0,45.0,3.0
+1103279,Female,43,Primary,Non - Working,No,No,47.0,162.0,17.9,1,Ini smear +,,Pvt. hospi,500,GH,0,,0,60.0,5.0
+1103376,Male,24,Middle,Working,Yes,No,47.0,163.0,17.7,0,Ini smear +,,Pvt. docto,750,GH,0,,0,30.0,6.0
+1103473,Male,52,Secondary,Working,No,No,35.0,164.0,13.0,0,Ini smear -,,Pvt. clini,500,Tambram Sanatorium,0,,0,90.0,55.0
+1103570,Female,48,Primary,Working,No,No,36.0,163.0,13.5,0,Ini smear -,,PHC,0,Tambram Sanatorium,0,GH,0,60.0,25.0
+1103667,Female,20,Higher Secondary,Working,No,No,34.0,157.0,13.8,0,Ini smear -,Positive,Pvt. clini,1000,Pvt. docto,2000,Pvt. hospi,1000,120.0,5.0
+1103958,Male,47,No Education,Working,Yes,Yes,50.0,165.0,18.4,0,Ini smear -,,GH,0,Pvt. docto,4000,Pvt. hospi,2500,90.0,10.0
+1104055,Male,28,Secondary,Working,No,No,48.0,165.0,17.6,1,Ini smear +,,Pvt. clini,1000,GH,0,,0,51.0,2.0
+1104249,Male,60,Primary,Working,Yes,Yes,58.0,168.0,20.5,0,Ini smear -,Positive,Tambram sanatorium,0,,0,,0,30.0,17.0
+1104346,Male,28,Middle,Working,No,No,55.0,162.0,21.0,0,Ini smear -,Positive,GH,0,GH,0,,0,150.0,21.0
+1104443,Male,48,Middle,Working,No,No,60.0,174.0,19.8,1,Ini smear +,,GH,0,Tambram Sanatorium,0,,0,12.0,6.0
+1104540,Male,60,No Education,Working,No,No,40.0,161.0,15.4,0,Ini smear +,,Pvt. hospi,300,Pvt. hospi,200,Tambram Sanatorium,0,7.0,65.0
+1104637,Male,50,No Education,Working,No,No,44.0,168.0,15.6,1,Ini smear -,Positive,Pvt. clini,2000,Tambram Sanatorium,0,,0,11.0,10.0
+1104734,Male,38,Middle,Working,No,No,44.0,166.0,16.0,0,Missing,Positive,Tambram sanatorium,0,,0,,0,5.0,5.0
+1104928,Female,55,No Education,Non - Working,No,No,47.0,172.0,15.9,0,Ini smear +,,Pvt. clini,1500,GH,0,,0,10.0,7.0
+1105025,Male,53,Middle,Working,Yes,No,44.0,170.0,15.2,0,Ini smear +,,Pvt. clini,200,Tambram Sanatorium,0,,0,11.0,11.0
+1105122,Male,58,No Education,Working,No,No,47.3,165.0,17.4,0,Ini smear +,,PHC,0,Tambram Sanatorium,0,,0,28.0,11.0
+1105219,Male,52,Middle,Working,No,No,46.0,164.0,17.1,0,Ini smear -,Positive,Pvt. docto,1000,GH,0,,0,17.0,24.0
+1105316,Male,60,Primary,Working,No,No,53.0,160.0,20.7,0,Ini smear +,,Pvt. docto,800,GH,0,,0,13.0,20.0
+1105413,Male,34,Primary,Working,Yes,No,43.0,164.0,16.0,0,Ini smear +,,Pvt. hospi,250,Pvt. clini,800,Tambram Sanatorium,0,30.0,11.0
+1105510,Female,19,Higher Secondary,Non - Working,No,No,35.8,159.0,14.2,0,Ini smear +,,Pvt. clini,1000,Pvt. clini,800,GH,0,8.0,7.0
+1105607,Male,60,Primary,Working,Yes,Yes,39.6,161.0,15.3,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,9.0,40.0
+1105704,Male,55,No Education,Working,No,Yes,40.6,164.0,15.1,0,Ini smear +,,Pvt. clini,500,Tambram Sanatorium,0,,0,30.0,5.0
+1105801,Male,39,Secondary,Working,No,Yes,42.9,166.0,15.6,0,Ini smear +,,PHC,0,GH,0,,0,31.0,6.0
+1105995,Male,55,No Education,Working,No,Yes,43.9,163.0,16.5,1,Ini smear -,Positive,Pvt. clini,800,Tambram Sanatorium,0,,0,15.0,15.0
+1106189,Male,25,Secondary,Working,No,Yes,40.3,162.0,15.4,0,Ini smear +,,Pvt. docto,1000,PHC,0,,0,3.0,9.0
+1106383,Male,65,Middle,Working,No,No,51.0,180.0,15.7,0,Ini smear +,,Pvt. clini,4000,Pvt. hospi,200,PHC,0,30.0,8.0
+1106480,Male,65,No Education,Working,No,No,45.0,165.0,16.5,0,Ini smear +,,Pvt. clini,200,PHC,0,,0,14.0,9.0
+1106577,Male,25,Higher Secondary,Working,No,No,42.6,169.0,14.9,0,Ini smear -,Positive,Pvt. hospi,6000,Tambram Sanatorium,0,,0,14.0,3.0
+1106868,Female,40,Primary,Working,No,No,48.0,160.5,18.6,1,Ini smear +,,Pvt. clini,1000,Pvt. hospi,1200,GH,0,365.0,6.0
+1106965,Male,60,Middle,Working,Yes,Yes,36.7,157.5,14.8,0,Ini smear +,,Pvt. hospi,350,Pvt. clini,240,Pvt. hospi,7000,30.0,1.0
+1107062,Male,63,Secondary,Working,No,No,45.8,162.5,17.3,0,Ini smear +,,Pvt. hospi,400,GH,0,,0,7.0,4.0
+1107159,Male,65,No Education,Non - Working,Yes,Yes,37.3,163.0,14.0,0,Ini smear +,,Pvt. clini,800,GH,0,,0,180.0,4.0
+1107256,Male,40,Middle,Working,Yes,Yes,34.5,159.0,13.6,0,Ini smear -,Positive,PHC,0,GH,0,Tambram Sanatorium,0,17.0,16.0
+1107353,Male,50,Secondary,Working,No,No,49.0,159.0,19.4,1,Ini smear +,,GH,0,Tambram Sanatorium,0,,0,23.0,15.0
+1107450,Male,45,No Education,Working,Yes,Yes,40.5,157.0,16.4,0,Ini smear +,Positive,PHC,0,Tambram Sanatorium,0,,0,16.0,11.0
+1107644,Male,65,Secondary,Working,No,No,39.0,168.0,13.8,0,Ini smear +,,PHC,0,Tambram Sanatorium,0,,0,28.0,9.0
+1107741,Male,35,Primary,Working,Yes,No,49.0,159.0,19.4,0,Ini smear +,,Pvt. clini,650,Tambram Sanatorium,0,,0,8.0,11.0
+1107838,Male,62,Primary,Non - Working,No,No,44.5,173.0,14.9,0,Ini smear -,Positive,Pvt. docto,750,Tambram Sanatorium,0,,0,35.0,58.0
+1107935,Male,52,Middle,Working,Yes,Yes,33.1,162.0,12.6,1,Missing,Positive,GH,0,Pvt. hospi,3000,Tambram Sanatorium,0,45.0,18.0
+1108032,Male,45,Primary,Working,Yes,Yes,45.6,172.0,15.4,0,Ini smear +,,GH,0,,0,,0,120.0,7.0
+1108129,Male,59,Higher Secondary,Working,No,No,36.0,167.0,12.9,1,Ini smear +,,GH,0,,0,,0,30.0,2.0
+1200182,Male,51,Primary,Working,Yes,No,55.0,162.0,21.0,1,Ini smear +,Negative,PHC,0,Pvt. clini,0,Pvt. hospi,700,17.0,8.0
+1200279,Male,45,Middle,Working,No,No,45.0,176.0,14.5,1,Ini smear +,Negative,Pvt. clini,500,Pvt. hospi,7000,GH,0,28.0,5.0
+1200376,Male,47,Middle,Working,No,No,52.0,164.0,19.3,0,Ini smear +,,Pvt. hospi,6000,Tambram Sanatorium,0,,0,31.0,35.0
+1200473,Male,75,Middle,Working,Yes,Yes,55.0,152.0,23.8,0,Ini smear -,Positive,Pvt. clini,120,Tambram Sanatorium,0,,0,12.0,28.0
+1200570,Male,66,Primary,Working,Yes,Yes,45.0,153.0,19.2,0,Ini smear +,,Pvt. clini,3000,Pvt. hospi,5000,,0,60.0,13.0
+1200764,Male,47,Middle,Working,No,No,49.0,172.0,16.6,0,Ini smear +,Negative,GH,0,Pvt. hospi,2000,,0,30.0,3.0
+1200958,Male,40,No Education,Working,Yes,Yes,36.0,167.0,12.9,0,Ini smear +,,Tambram sanatorium,0,,0,,0,30.0,13.0
+1201055,Male,38,Middle,Working,No,No,42.0,162.0,16.0,0,Ini smear -,Positive,Pvt. hospi,1700,Tambram Sanatorium,0,,0,30.0,9.0
+1201249,Male,60,No Education,Working,Yes,No,40.0,168.0,14.2,0,Ini smear +,,Pvt. clini,150,GH,0,,0,30.0,3.0
+1201346,Male,54,Secondary,Working,No,No,50.0,158.0,20.0,1,Ini smear +,,Pvt. hospi,1000,Pvt. clini,2000,GH,0,36.0,8.0
+1201443,Male,56,Middle,Working,Yes,Yes,57.0,159.0,22.5,1,Ini smear +,,Pvt. clini,1000,Pvt. hospi,5000,GH,0,60.0,7.0
+1201540,Male,49,Primary,Working,Yes,Yes,37.0,157.0,15.0,0,Ini smear +,,PHC,0,,0,,0,21.0,21.0
+1201637,Male,60,No Education,Working,No,No,38.0,167.0,13.6,0,Ini smear -,Positive,Pvt. clini,200,Pvt. hospi,500,PHC,0,15.0,11.0
+1201734,Male,65,No Education,Working,No,Yes,38.0,160.0,14.8,0,Ini smear -,Positive,Pvt. clini,200,Pvt. hospi,600,PHC,0,8.0,17.0
+1201831,Male,47,Primary,Working,No,No,46.0,156.0,18.9,0,Ini smear +,,GH,0,,0,,0,30.0,45.0
+1201928,Male,55,Primary,Working,No,No,43.0,166.0,15.6,0,Ini smear -,Positive,GH,0,GH,0,,0,30.0,16.0
+1202025,Male,56,Primary,Working,Yes,Yes,40.0,146.0,18.8,0,Ini smear +,,Pvt. clini,1000,Pvt. hospi,900,PHC,0,30.0,7.0
+1202122,Male,48,Primary,Working,Yes,Yes,36.0,151.0,15.8,0,Ini smear +,,Pvt. hospi,500,GH,0,,0,30.0,1.0
+1202316,Male,60,Middle,Working,Yes,Yes,46.0,158.0,18.4,0,Ini smear -,Positive,Pvt. hospi,1000,PHC,0,,0,60.0,14.0
+1202413,Male,48,Middle,Working,No,Yes,48.0,148.0,21.9,1,Ini smear -,Positive,Pvt. clini,2000,Tambram Sanatorium,0,,0,60.0,17.0
+1202510,Female,49,Primary,Non - Working,No,No,49.0,148.0,22.4,0,Ini smear -,Positive,Tambram sanatorium,0,GH,0,,0,33.0,10.0
+1202607,Male,62,Secondary,Working,Yes,Yes,40.0,162.0,15.2,0,Ini smear +,,Pvt. clini,2000,PHC,0,,0,60.0,53.0
+1202704,Female,21,Graduate,Non - Working,No,No,39.0,156.0,16.0,0,Ini smear -,Positive,Pvt. hospi,1000,Pvt. clini,2000,Tambram Sanatorium,0,31.0,17.0
+1202801,Male,58,Middle,Working,Yes,Yes,35.0,157.0,14.2,0,Ini smear +,,Tambram sanatorium,0,,0,,0,60.0,11.0
+1202995,Male,55,Primary,Working,Yes,Yes,44.0,165.0,16.2,0,Ini smear +,,GH,0,,0,,0,30.0,3.0
+1203092,Male,56,Missing,Working,No,No,38.0,154.0,16.0,0,Ini smear +,Positive,PHC,0,,0,,0,7.0,4.0
+1203189,Male,59,Graduate,Working,No,No,53.0,170.0,18.3,0,Ini smear -,Positive,Pvt. hospi,500,PHC,0,GH,0,31.0,2.0
+1203286,Female,35,Middle,Working,No,No,40.0,171.0,13.7,0,Ini smear +,Negative,Tambram sanatorium,0,,0,,0,7.0,5.0
+1203383,Female,45,No Education,Working,No,No,35.0,147.0,16.2,1,Ini smear +,Negative,Tambram sanatorium,0,,0,,0,30.0,28.0
+1203577,Male,68,No Education,Working,Yes,Yes,42.0,171.0,14.4,0,Ini smear +,,PHC,0,PHC,0,GH,0,14.0,5.0
+1203674,Male,40,Secondary,Working,No,Yes,68.0,167.0,24.4,0,Ini smear -,Positive,GH,0,,0,,0,1.0,6.0
+1203771,Male,63,Primary,Working,Yes,Yes,35.0,161.0,13.5,0,Ini smear +,Negative,Pvt. docto,4000,PHC,0,GH,0,2.0,3.0
+1203868,Female,40,No Education,Working,No,No,45.2,141.0,22.7,1,Ini smear +,,PHC,0,,0,,0,10.0,8.0
+1203965,Male,45,Middle,Working,No,No,39.0,164.0,14.5,1,Ini smear +,,PHC,0,GH,0,,0,3.0,3.0
+1204062,Male,45,Primary,Working,No,No,36.0,160.0,14.1,0,Ini smear +,,GH,0,,0,,0,1.0,12.0
+1204159,Male,50,Middle,Working,No,No,46.0,149.0,20.7,1,Ini smear +,,GH,0,Pvt. hospi,1000,,0,12.0,12.0
+1204256,Male,20,Higher Secondary,Working,No,No,40.0,160.0,15.6,0,Ini smear +,,PHC,0,GH,0,,0,3.0,2.0
+1204450,Male,60,No Education,Working,Yes,No,35.4,157.0,14.4,0,Ini smear +,,GH,0,,0,,0,10.0,17.0
+1204644,Male,65,Secondary,Working,No,No,69.0,142.0,34.2,1,Ini smear -,Positive,Pvt. docto,1600,Tambram Sanatorium,0,,0,180.0,19.0
+1204741,Male,60,Middle,Working,Yes,No,60.0,162.0,22.9,0,Missing,Positive,Other,50,Pvt. docto,1000,Pvt. hospi,3000,14.0,14.0
+1204838,Female,27,Middle,Working,No,No,42.0,143.0,20.5,0,Ini smear +,,Pvt. docto,30000,Pvt. docto,1500,Pvt. hospi,6500,180.0,7.0
+1204935,Female,65,No Education,Working,No,No,38.0,143.0,18.6,0,Ini smear +,,PHC,0,,0,,0,21.0,0.0
+1205032,Male,50,No Education,Non - Working,No,No,40.0,148.0,18.3,0,Ini smear +,,Pvt. clini,2000,PHC,0,,0,365.0,14.0
+1205129,Male,53,Middle,Working,Yes,Yes,46.0,155.0,19.1,1,Ini smear +,,Pvt. docto,40,Pvt. clini,800,Tambram Sanatorium,0,30.0,7.0
+1205226,Male,55,No Education,Working,Yes,Yes,46.0,170.0,15.9,0,Ini smear +,,Pvt. clini,300,PHC,0,,0,7.0,2.0
+1205323,Male,47,Primary,Working,No,No,64.0,161.0,24.7,0,Ini smear -,Positive,Pvt. docto,700,Pvt. clini,300,GH,0,3.0,4.0
+1205420,Male,57,Secondary,Working,No,No,46.9,156.0,19.3,1,Ini smear +,,Pvt. clini,4000,GH,0,,0,14.0,0.0
+1205517,Male,40,Middle,Working,Yes,No,38.5,154.0,16.2,0,Ini smear -,Positive,PHC,0,,0,,0,21.0,35.0
+1205614,Male,50,Middle,Working,Yes,No,40.5,162.0,15.4,0,Ini smear +,,Tambram sanatorium,0,,0,,0,7.0,18.0
+1205711,Male,67,Primary,Working,No,No,56.0,162.0,21.3,1,Ini smear -,Positive,Pvt. clini,300,Pvt. clini,1000,Pvt. hospi,17000,30.0,26.0
+1205808,Female,60,No Education,Non - Working,No,No,40.0,152.0,17.3,0,Ini smear -,Positive,Pvt. clini,1000,Pvt. clini,500,Pvt. docto,15000,30.0,9.0
+1205905,Male,66,Secondary,Working,No,No,42.3,159.0,16.7,0,Ini smear +,,Pvt. hospi,35000,,0,,0,7.0,6.0
+1206196,Male,55,Primary,Working,No,No,38.0,163.0,14.3,0,Ini smear +,,Pvt. docto,1500,Pvt. hospi,6000,,0,7.0,5.0
+1206390,Female,60,No Education,Working,No,No,55.2,163.0,20.8,0,Ini smear +,Positive,Pvt. hospi,20000,Tambram Sanatorium,0,,0,21.0,37.0
+1300286,Male,75,No Education,Working,Yes,Yes,45.0,164.0,16.7,0,Ini smear +,,Pvt. docto,4000,Pvt. docto,5000,PHC,0,,1.0
+1300383,Male,29,Middle,Working,Yes,No,52.0,173.0,17.4,0,Ini smear +,,Pvt. hospi,12000,PHC,0,,0,7.0,18.0
+1300480,Male,45,No Education,Working,Yes,Yes,40.0,162.0,15.2,0,Ini smear +,,Pvt. docto,2000,GH,0,,0,20.0,11.0
+1300674,Male,88,No Education,Non - Working,No,No,40.0,151.0,17.5,0,Ini smear -,Positive,PHC,0,,0,,0,,2.0
+1300771,Female,38,Primary,Non - Working,No,No,32.0,152.0,13.9,0,Ini smear +,Positive,Pvt. hospi,2500,Pvt. docto,600,PHC,0,7.0,2.0
+1300868,Female,60,No Education,Non - Working,No,No,32.0,151.0,14.0,0,Ini smear +,Negative,PHC,0,GH,0,,0,,7.0
+1300965,Male,57,No Education,Working,Yes,No,48.0,162.0,18.3,0,Ini smear +,,PHC,0,GH,0,,0,,6.0
+1301062,Male,67,No Education,Working,Yes,Yes,40.0,157.0,16.2,1,Ini smear +,,Pvt. docto,300,PHC,0,,0,10.0,9.0
+1301741,Male,75,No Education,Working,No,No,50.0,169.0,17.5,0,Ini smear -,Positive,Pvt. hospi,2000,Tambram Sanatorium,0,,0,30.0,0.0
+1301838,Male,55,No Education,Working,Yes,Yes,40.0,162.0,15.2,0,Ini smear -,Positive,Tambram sanatorium,0,,0,,0,30.0,7.0
+1301935,Male,60,No Education,Working,Yes,Yes,36.0,172.0,12.2,0,Ini smear +,,GH,0,,0,,0,4.0,2.0
+1302032,Male,50,Middle,Non - Working,No,No,45.0,152.0,19.5,0,Ini smear +,Positive,GH,0,,0,,0,2.0,0.0
+1302129,Female,60,Missing,Working,Yes,No,45.0,152.0,19.5,0,Ini smear +,,Pvt. clini,100,GH,0,,0,30.0,0.0
+1302323,Male,46,Primary,Non - Working,No,No,45.0,173.0,15.0,0,Ini smear -,Positive,GH,400,GH,0,,0,,8.0
+1302420,Male,80,No Education,Working,No,No,36.0,148.0,16.4,0,Ini smear +,Negative,GH,0,,0,,0,30.0,5.0
+1302517,Male,47,Middle,Working,No,No,45.0,168.0,15.9,1,Ini smear +,Negative,GH,0,Tambram Sanatorium,0,,0,30.0,16.0
+1302711,Male,42,Higher Secondary,Working,Yes,Yes,46.0,168.0,16.3,0,Ini smear +,Negative,Pvt. hospi,5000,,0,,0,,33.0
+1302905,Male,18,Higher Secondary,Non - Working,No,No,38.0,156.0,15.6,0,Ini smear +,Positive,GH,0,Pvt. clini,500,Pvt. docto,420,10.0,0.0
+1303293,Male,70,Primary,Working,Yes,Yes,45.0,177.0,14.4,0,Ini smear +,,GH,0,,0,,0,14.0,8.0
+1303390,Male,38,Middle,Working,Yes,No,42.0,159.0,16.6,0,Ini smear -,Positive,Pvt. hospi,1500,Tambram Sanatorium,0,GH,0,14.0,6.0
+1303584,Male,48,Middle,Working,Yes,No,65.0,163.0,24.5,0,Ini smear -,Positive,GH,0,,0,,0,30.0,18.0
+1303681,Male,59,Middle,Working,Yes,Yes,45.0,158.0,18.0,0,Ini smear +,,GH,0,,0,,0,30.0,4.0
+1303972,Male,65,No Education,Working,Yes,Yes,46.7,168.0,16.5,0,Ini smear +,,GH,0,,0,,0,60.0,8.0
+1304069,Male,57,Primary,Working,Yes,No,39.5,169.0,13.8,0,Ini smear +,,Pvt. hospi,300,GH,0,,0,8.0,8.0
+1304166,Male,51,Secondary,Working,Yes,No,50.0,167.0,17.9,1,Ini smear +,,PHC,0,GH,0,,0,30.0,2.0
+1304263,Male,65,No Education,Working,Yes,No,42.0,168.0,14.9,0,Ini smear +,,Pvt. clini,340,GH,0,,0,60.0,7.0
+1304360,Male,60,Primary,Working,No,No,65.0,175.0,21.2,0,Ini smear -,Positive,Pvt. docto,500,GH,0,,0,50.0,3.0
+1304554,Male,58,Primary,Working,Yes,Yes,56.0,169.0,19.6,0,Ini smear -,Positive,GH,0,,0,,0,30.0,0.0
+1304651,Male,40,Primary,Working,Yes,No,45.0,162.0,17.1,0,Ini smear +,,Pvt. clini,300,GH,0,,0,30.0,1.0
+1304748,Male,47,Middle,Working,Yes,Yes,50.0,171.0,17.1,0,Ini smear +,Negative,GH,0,,0,,0,7.0,4.0
+1304845,Female,26,Higher Secondary,Working,No,No,32.0,140.0,16.3,0,Ini smear +,,GH,0,,0,,0,10.0,4.0
+1304942,Male,62,No Education,Working,Yes,Yes,37.0,163.0,13.9,0,Ini smear +,,PHC,0,PHC,0,,0,14.0,4.0
+1305039,Male,40,Middle,Working,Yes,Yes,48.0,170.0,16.6,0,Ini smear +,,GH,0,,0,,0,15.0,2.0
+1305233,Male,24,Higher Secondary,Working,Yes,No,55.0,170.0,19.0,0,Ini smear +,,Pvt. hospi,2000,PHC,0,,0,5.0,4.0
+1305330,Male,38,Middle,Working,Yes,Yes,44.0,154.0,18.6,0,Ini smear +,,Pvt. hospi,1500,PHC,0,,0,14.0,5.0
+1305427,Female,33,Middle,Working,No,No,37.0,147.0,17.1,0,Ini smear +,,GH,0,,0,,0,7.0,3.0
+1305524,Male,66,No Education,Working,Yes,Yes,35.3,155.0,14.7,0,Ini smear +,,Pvt. hospi,2000,GH,0,,0,60.0,14.0
+1305621,Male,36,Secondary,Working,Yes,Yes,44.9,163.0,16.9,0,Ini smear +,,Pvt. hospi,1500,GH,0,,0,30.0,7.0
+1305718,Male,57,No Education,Working,Yes,No,56.0,159.0,22.2,0,Ini smear -,Positive,GH,0,,0,,0,4.0,6.0
+1305912,Male,65,Middle,Working,Yes,No,49.7,154.0,21.0,1,Ini smear +,,Pvt. hospi,10000,PHC,0,,0,4.0,
+1306106,Female,40,No Education,Working,No,No,51.6,147.0,23.9,0,Ini smear -,Positive,GH,0,,0,,0,3.0,5.0
+1306300,Male,65,Primary,Working,No,No,47.9,159.0,18.9,0,Ini smear +,Negative,GH,500,,0,,0,30.0,16.0
+1306494,Male,44,Middle,Working,No,No,47.0,156.0,19.3,1,Ini smear +,,GH,0,,0,,0,30.0,0.0
+1306591,Male,62,Primary,Working,No,Yes,59.0,167.0,21.2,0,Ini smear +,,PHC,0,PHC,0,,0,2.0,29.0
+1306688,Male,65,Middle,Working,No,Yes,43.0,160.0,16.8,1,Ini smear +,,Pvt. docto,4000,GH,0,,0,20.0,5.0
+1306979,Male,50,Primary,Working,Yes,No,44.1,163.0,16.6,1,Ini smear -,Positive,Pvt. hospi,700,GH,0,,0,30.0,20.0
+1307076,Male,65,Middle,Working,No,Yes,51.1,159.0,20.2,0,Ini smear -,Positive,GH,0,GH,0,,0,15.0,12.0
+1307173,Male,39,Primary,Working,Yes,No,42.0,169.0,14.7,1,Ini smear +,,GH,0,,0,,0,30.0,31.0
+1307270,Female,20,Secondary,Non - Working,No,No,40.0,153.0,17.1,0,Ini smear +,,GH,0,GH,0,,0,30.0,6.0
+1307367,Female,30,No Education,Working,No,No,42.7,148.0,19.5,0,Ini smear -,Positive,GH,0,GH,0,,0,15.0,7.0
+1307464,Female,45,No Education,Working,No,No,31.5,150.0,14.0,0,Ini smear +,Negative,Pvt. docto,800,Pvt. hospi,4000,PHC,0,30.0,1.0
+1307561,Male,37,No Education,Working,No,No,41.0,159.0,16.2,0,Ini smear +,,Pvt. docto,2000,PHC,0,GH,0,20.0,15.0
+1307658,Male,35,Middle,Working,No,No,39.2,162.0,14.9,0,Ini smear +,,GH,0,,0,,0,14.0,20.0
+1307755,Female,65,Primary,Non - Working,No,No,41.5,135.0,22.8,1,Ini smear -,Positive,GH,0,,0,,0,14.0,8.0
+1307852,Male,60,No Education,Working,No,Yes,51.6,169.0,18.1,0,Ini smear -,Positive,Pvt. hospi,1200,PHC,0,,0,1.0,4.0
+1307949,Female,23,Higher Secondary,Working,No,No,38.0,154.0,16.0,0,Ini smear -,Positive,Pvt. docto,1000,Pvt. hospi,700,PHC,0,3.0,32.0
+1308046,Male,40,Middle,Working,No,No,58.0,154.0,24.5,1,Ini smear -,Positive,Pvt. hospi,3000,GH,0,,0,15.0,9.0
+1308143,Male,26,Higher Secondary,Working,No,No,44.2,169.0,15.5,0,Ini smear +,Negative,Pvt. clini,600,GH,0,Pvt. clini,500,14.0,1.0
+1308240,Male,24,Secondary,Working,No,No,41.6,165.0,15.3,0,Ini smear +,,GH,0,,0,,0,14.0,8.0
+1308337,Male,66,Primary,Non - Working,No,No,36.2,168.0,12.8,0,Ini smear +,,Pvt. docto,300,GH,0,,0,21.0,16.0
+1308434,Male,46,Secondary,Non - Working,No,No,64.0,170.0,22.1,1,Missing,Positive,Pvt. hospi,30000,,0,,0,7.0,35.0
+1308628,Male,47,Secondary,Non - Working,No,No,41.7,158.0,16.7,0,Ini smear -,Positive,Pvt. docto,7000,Pvt. docto,0,PHC,0,14.0,1.0
+1308725,Male,65,Primary,Working,Yes,No,52.6,167.0,18.9,0,Missing,Positive,PHC,0,,0,,0,30.0,5.0
+1400196,Male,65,No Education,Non - Working,Yes,No,,,,0,Ini smear +,Positive,Pvt. docto,350,Pvt. hospi,800,PHC,0,30.0,4.0
+1400293,Male,65,Primary,Working,No,Yes,,,,0,Ini smear +,,Pvt. clini,1500,PHC,0,,0,37.0,3.0
+1400390,Male,50,No Education,Working,No,No,,,,1,Ini smear -,Positive,Pvt. clini,1000,Pvt. docto,1000,Pvt. hospi,2000,14.0,1.0
+1400487,Male,32,Primary,Working,No,No,,,,0,Ini smear +,,Pvt. clini,500,Pvt. docto,150,Pvt. hospi,1000,36.0,2.0
+1400584,Male,45,Higher Secondary,Working,No,No,50.0,,,1,Ini smear -,Positive,Pvt. hospi,3000,PHC,0,,0,37.0,0.0
+1400681,Female,40,No Education,Working,No,No,35.0,,,0,Ini smear +,,Pvt. clini,3000,Pvt. clini,900,PHC,0,30.0,7.0
+1400778,Male,70,No Education,Working,No,No,,,,1,Ini smear -,Positive,Pvt. hospi,6000,Tambram Sanatorium,0,GH,0,26.0,25.0
+1401069,Male,56,Secondary,Working,No,No,,,,1,Ini smear -,Positive,Pvt. clini,0,Pvt. clini,0,Pvt. clini,1500,60.0,12.0
+1401166,Male,60,No Education,Working,No,No,45.0,,,1,Ini smear +,,Pvt. hospi,10000,T.Pvt,3000,,0,15.0,7.0
+1401263,Male,59,No Education,Working,No,No,45.0,,,1,Ini smear +,,PHC,0,PHC,0,GH,0,,16.0
+1401360,Female,47,No Education,Working,No,No,45.0,,,0,Ini smear +,,Pvt. hospi,2500,Pvt. hospi,2000,,0,15.0,4.0
+1401457,Male,45,Missing,Working,Yes,Yes,48.0,,,0,Ini smear +,,GH,0,,0,,0,15.0,18.0
+1401554,Male,55,Primary,Working,No,No,48.0,,,1,Ini smear +,,Pvt. clini,1500,Pvt. clini,250,Tambram Sanatorium,0,30.0,20.0
+1401651,Male,58,No Education,Working,Yes,Yes,45.0,,,0,Ini smear +,,GH,0,,0,,0,90.0,12.0
+1401748,Male,55,Missing,Working,No,No,32.0,158.0,12.8,0,Ini smear +,,Pvt. hospi,4500,Pvt. hospi,1000,Tambram Sanatorium,0,60.0,0.0
+1401845,Male,55,Middle,Working,Yes,No,40.0,169.0,14.0,1,Ini smear +,,Pvt. clini,2300,Pvt. hospi,1500,,0,19.0,8.0
+1401942,Female,58,No Education,Working,No,No,50.0,,,1,Ini smear +,,Pvt. hospi,3500,Tambram Sanatorium,0,,0,25.0,3.0
+1402039,Male,70,No Education,Working,No,No,30.0,152.0,13.0,0,Ini smear +,,Pvt. clini,900,GH,0,,0,27.0,10.0
+1402233,Male,35,Middle,Working,Yes,No,52.0,155.0,21.6,0,Ini smear +,Negative,Pvt. hospi,0,Pvt. clini,0,GH,0,15.0,10.0
+1402427,Male,40,Secondary,Working,Yes,No,37.0,160.0,14.5,0,Ini smear +,Negative,Pvt. clini,500,Pvt. clini,500,Pvt. hospi,15000,13.0,10.0
+1402621,Male,58,Secondary,Working,No,No,40.0,160.0,15.6,0,Ini smear +,,Pvt. hospi,1500,PHC,0,,0,15.0,1.0
+1402718,Male,46,Higher Secondary,Working,Yes,Yes,37.0,159.0,14.6,0,Ini smear +,,Tambram sanatorium,0,,0,,0,20.0,6.0
+1402815,Male,73,Middle,Working,No,Yes,55.0,172.0,18.6,0,Ini smear +,,Pvt. docto,500,GH,0,,0,9.0,2.0
+1402912,Male,27,Middle,Working,Yes,No,41.0,170.0,14.2,0,Ini smear +,,Pvt. docto,200,Pvt. docto,150,PHC,0,10.0,1.0
+1403009,Male,65,No Education,Working,No,No,40.0,158.0,16.0,1,Ini smear -,Positive,Pvt. docto,500,Pvt. docto,300,Pvt. hospi,1000,110.0,9.0
+1403106,Male,23,Primary,Working,Yes,No,110.0,172.0,37.2,0,Ini smear +,,Pvt. docto,300,GH,0,,0,14.0,8.0
+1403203,Female,24,Higher Secondary,Working,No,No,34.0,158.0,13.6,0,Ini smear +,,GH,0,Pvt. docto,540,GH,0,14.0,6.0
+1403300,Male,34,Middle,Working,Yes,No,40.0,153.0,17.1,0,Ini smear -,Positive,Pvt. clini,150,Tambram Sanatorium,0,,0,4.0,6.0
+1403494,Female,55,No Education,Working,No,No,39.0,155.0,16.2,1,Ini smear +,,Pvt. docto,400,Tambram Sanatorium,0,,0,37.0,42.0
+1403591,Female,22,Higher Secondary,Non - Working,No,No,34.0,159.0,13.4,0,Ini smear -,Positive,Pvt. docto,450,PHC,0,,0,5.0,7.0
+1403688,Female,20,Higher Secondary,Non - Working,No,No,32.0,158.0,12.8,0,Ini smear -,Positive,PHC,0,Pvt. hospi,300,PHC,0,30.0,8.0
+1403785,Male,28,Secondary,Working,Yes,Yes,41.9,176.0,13.5,0,Ini smear +,,Pvt. docto,150,PHC,0,GH,0,10.0,5.0
+1403882,Male,64,Primary,Working,Yes,Yes,40.0,153.0,17.1,0,Ini smear +,,Pvt. docto,150,Pvt. hospi,450,GH,0,90.0,4.0
+1403979,Male,60,Primary,Working,Yes,No,42.0,170.0,14.5,1,Ini smear +,,Pvt. hospi,420,GH,0,,0,30.0,3.0
+1404173,Male,64,Secondary,Working,No,Yes,50.0,165.0,18.4,0,Ini smear +,,Pvt. docto,180,PHC,0,,0,5.0,8.0
+1404270,Male,60,Primary,Working,Yes,No,40.0,155.0,16.6,0,Ini smear -,Positive,GH,0,Tambram Sanatorium,0,,0,90.0,15.0
+1404464,Male,55,Primary,Working,Yes,Yes,42.0,151.0,18.4,1,Ini smear +,,Pvt. hospi,200,Pvt. hospi,300,Tambram Sanatorium,0,30.0,7.0
+1404561,Male,49,Primary,Working,Yes,No,40.0,158.0,16.0,1,Ini smear -,Positive,Pvt. hospi,850,Pvt. hospi,600,GH,0,44.0,13.0
+1404755,Male,53,Secondary,Working,Yes,No,40.0,161.0,15.4,0,Ini smear +,,PHC,0,,0,,0,10.0,6.0
+1404852,Male,60,No Education,Working,Yes,Yes,49.0,172.0,16.6,1,Ini smear +,,Pvt. hospi,1500,PHC,0,,0,30.0,12.0
+1404949,Male,21,Secondary,Working,Yes,No,42.0,165.0,15.4,0,Ini smear +,,GH,0,,0,,0,30.0,1.0
+1405046,Male,20,Graduate,Non - Working,Yes,Yes,50.0,169.0,17.5,0,Ini smear +,,GH,0,,0,,0,14.0,1.0
+1405240,Male,40,Secondary,Working,Yes,No,56.0,165.0,20.6,1,Ini smear +,,GH,0,,0,,0,7.0,7.0
+1405434,Male,27,Middle,Working,Yes,No,39.0,153.0,16.7,0,Ini smear +,,Pvt. clini,200,PHC,0,,0,7.0,0.0
+1405531,Female,37,No Education,Working,No,No,36.0,152.0,15.6,0,Ini smear +,,Pvt. hospi,750,Tambram Sanatorium,0,,0,14.0,12.0
+1405628,Male,40,Middle,Working,Yes,No,67.0,170.0,23.2,1,Ini smear +,,Pvt. clini,1500,Pvt. hospi,1300,PHC,0,11.0,6.0
+1405725,Male,40,Secondary,Working,Yes,No,73.0,170.0,25.3,1,Ini smear +,,Pvt. hospi,2000,Pvt. hospi,1000,GH,0,21.0,15.0
+1405919,Female,45,Secondary,Non - Working,No,No,32.3,156.0,13.3,0,Ini smear +,,PHC,0,Pvt. hospi,1200,Tambram Sanatorium,0,37.0,30.0
+1406113,Male,29,Primary,Working,Yes,No,38.2,162.0,14.6,0,Ini smear +,,Pvt. clini,650,PHC,0,,0,7.0,14.0
+1406210,Male,43,Secondary,Working,Yes,No,56.0,160.0,21.9,1,Ini smear +,,Pvt. hospi,400,Pvt. clini,2100,GH,0,7.0,2.0
+1406307,Male,65,Middle,Working,Yes,Yes,30.0,146.0,14.1,0,Ini smear +,Negative,Pvt. hospi,4200,Tambram Sanatorium,0,,0,60.0,23.0
+1500300,Male,50,No Education,Non - Working,No,No,37.0,155.0,15.4,1,Ini smear -,Positive,Tambram sanatorium,0,,0,,0,15.0,7.0
+1500494,Male,70,No Education,Non - Working,No,No,45.0,155.0,18.7,0,Ini smear +,,GH,1000,Pvt. docto,24000,,0,30.0,40.0
+1501270,Male,55,No Education,Non - Working,No,No,45.0,155.0,18.7,0,Ini smear +,,Tambram sanatorium,0,,0,,0,105.0,7.0
+1501367,Male,55,No Education,Non - Working,No,Yes,35.0,150.0,15.6,0,Ini smear +,,GH,0,,0,,0,14.0,3.0
+1501561,Male,65,No Education,Non - Working,No,No,40.0,155.0,16.6,0,Ini smear +,Positive,GH,0,,0,,0,60.0,6.0
+1501658,Male,67,No Education,Non - Working,No,No,42.0,150.0,18.7,0,Ini smear +,,GH,0,,0,,0,21.0,3.0
+1501852,Male,48,No Education,Non - Working,No,No,40.0,155.0,16.6,0,Ini smear +,,GH,0,,0,,0,10.0,14.0
+1501949,Male,55,No Education,Non - Working,No,No,45.0,170.0,15.6,0,Ini smear +,,GH,0,,0,,0,7.0,4.0
+1502046,Male,76,Middle,Non - Working,No,No,35.0,145.0,16.6,0,Ini smear +,,Tambram sanatorium,0,,0,,0,30.0,27.0
+1502143,Male,42,Secondary,Non - Working,No,No,50.0,155.0,20.8,0,Ini smear +,,Pvt. hospi,6000,,0,,0,9.0,9.0
+1502240,Male,76,No Education,Non - Working,No,No,40.0,155.0,16.6,0,Ini smear -,Positive,GH,0,,0,,0,7.0,4.0
+1502337,Male,22,Higher Secondary,Working,No,No,52.0,172.0,17.6,0,Ini smear -,Positive,GH,0,,0,,0,7.0,9.0
+1502434,Male,65,No Education,Non - Working,No,No,50.0,170.0,17.3,0,Ini smear +,Positive,Tambram sanatorium,0,,0,,0,30.0,12.0
+1502531,Female,45,No Education,Non - Working,No,No,44.0,165.0,16.2,0,Ini smear -,Positive,Pvt. hospi,6000,,0,,0,30.0,28.0
+1502628,Male,24,Graduate,Working,No,No,55.0,175.0,18.0,0,Ini smear -,Positive,Pvt. clini,450,PHC,0,,0,7.0,1.0
+1502822,Male,35,Higher Secondary,Working,No,No,55.0,180.0,17.0,0,Ini smear +,,GH,0,,0,,0,14.0,22.0
+1503016,Male,53,Middle,Working,No,No,63.0,180.0,19.4,1,Ini smear +,,GH,0,,0,,0,14.0,4.0
+1503210,Male,46,No Education,Working,Yes,Yes,38.6,160.0,15.1,0,Ini smear +,,PHC,0,GH,0,,0,90.0,5.0
+1503307,Male,45,No Education,Working,No,No,65.0,175.0,21.2,0,Ini smear +,,GH,0,,0,,0,7.0,4.0
+1503404,Male,35,Middle,Working,Yes,No,,160.0,,0,Ini smear +,,GH,0,,0,,0,21.0,11.0
+1503501,Male,57,Primary,Non - Working,No,No,45.0,180.0,13.9,0,Ini smear +,,GH,0,,0,,0,14.0,18.0
+1503695,Female,19,Higher Secondary,Non - Working,No,No,36.9,153.0,15.8,0,Ini smear +,,PHC,0,Tambram Sanatorium,0,,0,18.0,19.0
+1503792,Female,40,No Education,Working,No,No,42.0,140.0,21.4,0,Ini smear +,,Pvt. clini,20000,GH,0,Tambram Sanatorium,0,201.0,3.0
+1503986,Male,18,Higher Secondary,Non - Working,No,No,42.0,152.0,18.2,0,Ini smear +,Negative,GH,0,Pvt. clini,500,GH,0,14.0,7.0
+1504083,Female,60,No Education,Non - Working,No,No,42.0,150.0,18.7,1,Ini smear +,Positive,Pvt. docto,700,GH,0,,0,2.0,1.0
+1504180,Female,50,No Education,Working,No,No,33.0,147.0,15.3,0,Ini smear -,Positive,Pvt. clini,800,Pvt. hospi,1800,Tambram Sanatorium,0,51.0,20.0
+1504277,Male,65,No Education,Working,No,No,42.0,155.0,17.5,1,Ini smear +,,Pvt. docto,500,Tambram Sanatorium,0,,0,150.0,54.0
+1504374,Male,38,Middle,Working,No,No,44.0,160.0,17.2,0,Ini smear +,Negative,Pvt. clini,1000,Pvt. docto,1000,GH,0,21.0,5.0
+1504568,Female,22,Middle,Working,No,No,34.0,150.0,15.1,0,Ini smear +,Negative,Pvt. hospi,1500,Tambram Sanatorium,0,,0,31.0,9.0
+1504762,Male,62,Middle,Working,Yes,Yes,34.0,160.0,13.3,0,Ini smear +,Positive,Pvt. clini,400,Tambram Sanatorium,0,,0,7.0,5.0
+1504859,Male,49,Middle,Working,Yes,No,57.0,170.0,19.7,1,Missing,Positive,Pvt. hospi,700,GH,0,,0,30.0,7.0
+1504956,Male,50,Primary,Working,Yes,Yes,50.0,175.0,16.3,1,Ini smear +,Positive,Tambram sanatorium,0,,0,,0,21.0,13.0
+1505053,Male,60,No Education,Working,No,No,38.0,165.0,14.0,0,Ini smear +,Positive,Pvt. clini,400,Tambram Sanatorium,0,,0,30.0,12.0
+1505150,Male,68,No Education,Working,Yes,Yes,48.0,165.0,17.6,0,Ini smear +,Positive,GH,0,Pvt. hospi,0,PHC,0,90.0,4.0
+1505247,Male,24,Higher Secondary,Working,No,No,48.0,175.0,15.7,0,Ini smear -,Positive,Pvt. hospi,10000,PHC,0,,0,21.0,11.0
+1505441,Male,48,No Education,Working,Yes,No,39.0,160.0,15.2,0,Ini smear +,,Pvt. docto,700,GH,0,,0,14.0,0.0
+1505538,Male,54,Middle,Working,No,No,50.0,150.0,22.2,1,Ini smear +,Negative,Pvt. clini,750,GH,0,,0,7.0,8.0
+1505635,Male,50,No Education,Working,Yes,Yes,40.0,171.0,13.7,0,Ini smear +,,PHC,0,GH,0,,0,90.0,7.0
+1505732,Male,61,Primary,Working,Yes,Yes,45.3,171.0,15.5,0,Ini smear +,Positive,Pvt. clini,600,GH,0,,0,7.0,8.0
+1505926,Male,39,Middle,Working,Yes,Yes,49.0,167.0,17.6,0,Ini smear -,Positive,Other,0,GH,3000,,0,13.0,16.0
+1506023,Male,44,Primary,Working,Yes,Yes,60.0,184.0,17.7,0,Ini smear +,Positive,Pvt. docto,600,Pvt. hospi,750,PHC,0,30.0,3.0
+1506120,Male,37,No Education,Working,No,No,,160.0,,0,Ini smear +,Positive,PHC,0,Pvt. hospi,8000,PHC,0,15.0,7.0
+1506217,Male,61,Secondary,Working,No,No,49.0,160.0,19.1,0,Ini smear -,Positive,GH,500,Tambram Sanatorium,0,,0,30.0,11.0
+1506314,Male,50,No Education,Working,Yes,No,34.0,170.0,11.8,1,Ini smear -,Positive,GH,0,Tambram Sanatorium,0,,0,47.0,38.0
+1506411,Male,61,Primary,Non - Working,Yes,Yes,56.0,170.0,19.4,0,Ini smear +,,GH,0,,0,,0,7.0,3.0
+1506508,Male,53,Middle,Working,Yes,Yes,37.3,168.0,13.2,0,Ini smear +,Positive,PHC,0,Tambram Sanatorium,0,,0,114.0,14.0
+1506702,Male,68,Primary,Non - Working,Yes,Yes,56.0,178.0,17.7,1,Ini smear +,Positive,Pvt. hospi,10000,Pvt. hospi,1000,PHC,0,15.0,3.0
+1506896,Male,25,Middle,Working,No,No,46.6,183.0,13.9,0,Ini smear +,Positive,Pvt. hospi,10000,Tambram Sanatorium,0,,0,13.0,7.0
+1506993,Male,32,Higher Secondary,Working,No,No,59.0,152.0,25.5,0,Ini smear +,Positive,Pvt. clini,2000,GH,0,,0,60.0,4.0
+1507090,Female,55,No Education,Working,No,No,41.0,156.0,16.8,0,Ini smear +,Positive,GH,0,Tambram Sanatorium,0,,0,60.0,14.0
+1507187,Female,45,No Education,Non - Working,No,No,63.5,149.0,28.6,1,Ini smear -,Positive,Pvt. hospi,0,Pvt. hospi,6000,PHC,0,14.0,13.0
+1507284,Female,40,No Education,Working,No,No,39.4,152.0,17.1,0,Ini smear +,Positive,GH,0,Pvt. clini,2400,PHC,0,11.0,11.0
+1507381,Female,20,Higher Secondary,Working,No,No,40.0,152.0,17.3,0,Ini smear +,,GH,0,,0,,0,4.0,11.0
+1507478,Male,55,Middle,Working,Yes,Yes,48.0,186.0,13.9,0,Ini smear +,,PHC,0,,0,,0,21.0,14.0
+1507575,Female,20,Secondary,Working,No,No,40.0,152.0,17.3,0,Ini smear +,Positive,GH,0,GH,0,Pvt. docto,2000,16.0,2.0
+1507672,Male,44,No Education,Working,No,No,57.0,168.0,20.2,0,Ini smear +,,Pvt. clini,1000,Tambram Sanatorium,0,,0,30.0,20.0
+1507769,Male,60,No Education,Non - Working,Yes,No,48.0,177.0,15.3,0,Ini smear +,Positive,Pvt. clini,2000,Pvt. docto,1000,GH,0,30.0,12.0
+1600113,Male,55,Primary,Working,Yes,Yes,42.6,142.0,21.1,1,Ini smear +,,GH,0,,0,,0,14.0,4.0
+1600210,Male,63,Primary,Working,No,No,61.0,172.0,20.6,1,Ini smear +,,T.Pvt,5000,,0,,0,14.0,5.0
+1600307,Female,35,Primary,Non - Working,No,No,50.0,130.0,29.6,1,Ini smear +,,Pvt. clini,5000,GH,0,,0,30.0,2.0
+1600404,Male,49,Primary,Working,No,No,48.0,160.0,18.7,1,Ini smear +,,Pvt. hospi,15000,GH,0,,0,30.0,2.0
+1600501,Male,27,Secondary,Working,Yes,Yes,50.0,165.0,18.4,0,Ini smear -,,Pvt. clini,200,Pvt. hospi,400,Tambram Sanatorium,0,30.0,6.0
+1600695,Female,24,Secondary,Working,No,No,38.0,125.0,24.3,0,Ini smear +,Negative,Tambram sanatorium,0,GH,0,,0,8.0,19.0
+1600889,Male,45,Middle,Working,Yes,Yes,40.5,135.0,22.2,0,Ini smear +,,Pvt. docto,150,GH,0,,0,7.0,7.0
+1600986,Male,32,Graduate,Working,No,No,58.0,155.0,24.1,0,Ini smear -,Positive,Pvt. hospi,3000,Pvt. clini,700,Pvt. hospi,20000,90.0,13.0
+1601083,Male,60,Primary,Working,No,No,48.0,145.0,22.8,1,Ini smear +,,Pvt. hospi,300,GH,0,,0,30.0,4.0
+1601180,Male,44,Middle,Non - Working,No,No,46.0,160.0,18.0,1,Ini smear +,,Pvt. hospi,8000,Pvt. hospi,1000,Pvt. hospi,450,45.0,20.0
+1601277,Male,53,Secondary,Working,Yes,Yes,60.0,152.0,26.0,1,Ini smear +,,Pvt. clini,2000,GH,0,,0,17.0,5.0
+1601374,Female,49,Primary,Working,No,No,60.0,160.0,23.4,1,Ini smear +,,Pvt. hospi,6000,Tambram Sanatorium,0,,0,36.0,15.0
+1601568,Male,20,Higher Secondary,Non - Working,No,No,33.0,165.0,12.1,0,Ini smear +,Negative,Pvt. docto,1000,GH,0,,0,28.0,7.0
+1601665,Male,62,No Education,Working,No,Yes,49.0,168.0,17.4,1,Ini smear -,Positive,Pvt. clini,1000,GH,0,,0,90.0,9.0
+1601762,Male,60,No Education,Working,No,Yes,43.6,165.0,16.0,0,Ini smear -,Positive,GH,0,,0,,0,14.0,16.0
+1601859,Female,45,No Education,Working,No,No,48.0,150.0,21.3,0,Ini smear +,Positive,Pvt. docto,4000,GH,0,,0,180.0,19.0
+1601956,Male,48,No Education,Working,No,No,45.0,160.0,17.6,0,Ini smear -,Positive,Pvt. clini,1000,Pvt. docto,3000,GH,0,28.0,1.0
+1602053,Male,52,Secondary,Working,Yes,No,52.0,160.0,20.3,0,Ini smear +,Negative,Pvt. docto,2500,GH,0,,0,12.0,6.0
+1602150,Male,64,Secondary,Working,No,No,53.0,156.0,21.8,1,Ini smear +,Negative,Pvt. docto,2000,GH,0,,0,90.0,3.0
+1602247,Female,38,No Education,Working,No,No,32.0,144.0,15.4,0,Ini smear -,Positive,Pvt. docto,200,Pvt. docto,500,GH,0,16.0,6.0
+1602344,Male,53,Middle,Working,No,No,54.0,164.0,20.1,1,Ini smear +,,GH,0,,0,,0,60.0,9.0
+1602441,Female,60,No Education,Non - Working,No,No,48.4,162.0,18.4,0,Ini smear +,Negative,PHC,0,GH,0,,0,187.0,2.0
+1602538,Male,58,No Education,Working,No,No,47.0,159.0,18.6,1,Ini smear -,Positive,GH,0,GH,500,,0,30.0,14.0
+1602635,Male,62,Primary,Non - Working,No,No,60.1,170.0,20.8,1,Ini smear -,Positive,Pvt. docto,3000,GH,0,,0,21.0,16.0
+1602732,Male,55,No Education,Working,Yes,No,38.3,164.0,14.2,0,Ini smear +,,GH,0,,0,,0,3.0,3.0
+1602829,Male,25,Graduate,Working,No,No,48.4,167.0,17.4,0,Ini smear +,Negative,Pvt. clini,650,Pvt. hospi,350,Pvt. hospi,10000,25.0,8.0
+1603023,Male,43,Middle,Working,Yes,Yes,40.2,163.0,15.1,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,30.0,6.0
+1603120,Male,35,No Education,Working,Yes,Yes,46.6,168.0,16.5,0,Ini smear +,,Pvt. docto,3000,GH,0,,0,30.0,2.0
+1603217,Male,57,Middle,Working,No,No,46.5,162.0,17.7,0,Ini smear +,Negative,Pvt. docto,200,GH,0,,0,30.0,16.0
+1603314,Male,36,Middle,Working,Yes,Yes,43.5,160.0,17.0,0,Ini smear +,,GH,0,,0,,0,14.0,8.0
+1603411,Male,23,Higher Secondary,Working,No,No,47.5,169.0,16.6,0,Ini smear +,,Pvt. docto,1000,GH,0,,0,14.0,4.0
+1603508,Male,41,No Education,Working,No,No,48.0,175.0,15.7,0,Ini smear +,,Pvt. docto,500,GH,0,,0,30.0,2.0
+1603605,Male,52,Primary,Working,No,No,46.0,172.0,15.5,0,Ini smear +,,Pvt. docto,21000,GH,0,,0,74.0,3.0
+1603702,Male,39,Primary,Working,Yes,No,62.0,162.0,23.6,1,Ini smear +,,Pvt. docto,500,Pvt. docto,300,GH,0,30.0,20.0
+1603896,Male,45,No Education,Working,No,Yes,43.2,180.0,13.3,0,Ini smear +,,Pvt. docto,5000,GH,0,,0,60.0,10.0
+1603993,Male,36,Primary,Working,No,No,41.4,166.0,15.0,0,Ini smear +,,Pvt. clini,1000,Pvt. docto,500,GH,0,30.0,10.0
+1604090,Female,27,Secondary,Working,No,No,33.0,148.0,15.1,0,Ini smear +,,Pvt. docto,500,GH,0,,0,30.0,14.0
+1604187,Male,35,Secondary,Working,Yes,No,50.0,164.0,18.6,0,Ini smear +,,Pvt. docto,500,GH,0,,0,30.0,10.0
+1604284,Male,47,No Education,Working,Yes,Yes,46.7,160.0,18.2,0,Ini smear +,,Pvt. docto,500,GH,0,,0,30.0,15.0
+1604381,Male,55,No Education,Working,No,Yes,44.0,166.0,16.0,0,Ini smear +,,Pvt. clini,500,Pvt. docto,5000,GH,0,90.0,5.0
+1604478,Male,35,Primary,Working,Yes,No,45.0,161.0,17.4,1,Ini smear +,Positive,Pvt. clini,4500,GH,0,,0,21.0,7.0
+1604575,Male,63,Primary,Working,Yes,Yes,52.6,176.0,17.0,0,Ini smear +,,Pvt. hospi,400,GH,0,GH,0,365.0,13.0
+1604672,Male,44,Middle,Working,Yes,Yes,42.7,175.0,13.9,0,Ini smear +,,Pvt. docto,9000,Pvt. docto,800,GH,0,14.0,11.0
+1604769,Male,60,Middle,Working,No,No,64.2,175.0,21.0,1,Ini smear +,Positive,Pvt. clini,500,Tambram Sanatorium,0,,0,14.0,10.0
+1604866,Male,63,Middle,Working,No,Yes,38.5,160.0,15.0,1,Ini smear +,,Pvt. docto,1000,Tambram Sanatorium,0,,0,180.0,22.0
+1604963,Male,65,No Education,Working,No,No,37.0,167.0,13.3,0,Ini smear +,,PHC,0,Tambram Sanatorium,0,,0,150.0,20.0
+1605060,Male,60,Middle,Working,No,No,46.8,155.5,19.4,0,Missing,Positive,Pvt. hospi,300,Pvt. clini,3200,GH,0,90.0,2.0

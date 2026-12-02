@@ -1,0 +1,69 @@
+<---
+title: My First Quarto Document
+
+author: Mbiti
+
+format: 
+html:pdf
+  embed-resources: true
+  execute:
+  echo: false
+  
+---
+---
+# Level 1 Header
+
+Markdown Lets you use *italics* and also **embolden** text. 
+
+-First element
+
+
+-Second element
+
+You can also add [links](https://thegraphcourses.org) 
+
+
+You can also embed images
+
+![description of the image](images/tgc_unity.png)
+## Level 2 Header
+
+### Level 3 Header
+
+---
+
+```{python}
+#| echo: false
+#| eval: false
+2+2
+```
+
+```{python}
+3*4
+4*4
+for num in[1,2,3]:
+    print(num)
+```
+#Displaying Tables
+
+```{python}
+import plotly.express as px
+from itables import show
+tips = px.data.tips()
+show(tips)
+```
+# Displaying Plots
+
+```{python}
+px.violin(tips, x="tip",y="sex")
+```
+
+# Displaying Plots
+
+
+```{python}
+tips_sex=px.violin(tips, x="tip",y="sex")
+tips_sex.write_image('outputs/tips by sex.png')
+```
+
+![outputs/tips by sex.png]

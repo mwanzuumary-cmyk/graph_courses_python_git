@@ -1,0 +1,149 @@
+# Learning Objectives
+-Understand how to create new variables in a DataFrame.
+-Learn how to modify existing variables.
+#imports
+
+
+```{python}
+import pandas as pd
+
+pd.options.mode.copy_on_write = True
+```
+
+
+```{python}
+counties=pd.read_csv(r"C:\Users\USER\Downloads\Graph_Courses01\week_6_prework\us_counties_data.csv")
+counties
+```
+
+
+```{python}
+area_df=counties[["county","area_sq_miles","pop_20"]]
+area_df
+```
+
+# Creating New Variables
+
+```{python}
+# New variable with area in sq km
+area_df["area_sq_km"]= area_df["area_sq_miles"] * 2.59
+# New var area in hectares
+area_df["area_hectares"] = area_df["area_sq_km"]*100
+
+area_df
+```
+
+
+# Practice Q: Area in Acres
+Using the 'area_df' dataset,create a new column called 'area_acres' by multiplying the 'area_sq_miles' variable by 640. Store the result back into 'area_df' and display the dataframe.
+
+```{python}
+area_df["area_acres"] = area_df["area_sq_miles"]* 640
+
+area_df
+
+```
+
+# M0difying Existing Variables
+
+```{python}
+area_df["area_sq_km"] = area_df["area_sq_km"].round(2)
+area_df
+```
+# Practice Q: Rounding 'area acres'
+Using the 'area_df' dataset,round the 'area_acres' variable to one decimal place. Update the Dataframe and display it
+
+```{python}
+# area_acres to 1 decimal place
+area_df["area_acres"] = area_df["area_acres"].round(1)
+
+area_df
+```
+#Calculating with multiple Variables.
+
+```{python}
+area_df["pop_per_sq_km"]= (area_df["pop_20"] / area_df["area_sq_km"]).round(1)
+
+area_df=area_df.sort_values(by="pop_per_sq_km",ascending= False)
+area_df
+```
+
+# Practice Q : Foreign Born percentage
+Use the 'counties' dataset to calculate the percentage of foreign-born residents in each county.(Remember to multiply your proportion by 100).The variable 'foreign_born_number' shows the number of foreign-born residents and'pop_20' shows the total population.
+
+
+```{python}
+counties.head
+```
+
+
+
+```{python}
+#Foreign Born Residents
+Foreign_Born_Percentage= counties["Foreign_Born_Percentage"]= (counties["foreign_born_num"]/counties ["pop_20"])*100
+Foreign_Born_Percentage
+
+```
+
+```{python}
+#Foreign Born residents
+Foreign_Born_Percentage= counties[["county", "Foreign_Born_Percentage","pop_20"]].round(2)
+Foreign_Born_Percentage
+```
+# Creating Boolean Variables
+
+```{python}
+area_df["pop_per_sq_km"]=(area_df["pop_20"]/area_df["area_sq_km"]).round(1)
+area_df=area_df.sort_values(by="pop_per_sq_km",ascending=False)
+area_df
+```
+
+# Counties with the highest number of foreigners
+
+
+```{python}
+# Counties with the highest foreign born percentage
+Foreign_Born_Percentage= counties[["county", "Foreign_Born_Percentage"]].sort_values(
+    "Foreign_Born_Percentage", ascending=False
+)
+Foreign_Born_Percentage
+```
+# Answer
+# Miami-Dade,FL and Queens,NY
+
+```{python}
+changes_df=counties[["county", "pop_change_2010_2020","pct_emp_change_2010_2021"]]
+changes_df
+```
+
+```{python}
+changes_df["pop_increase"]=changes_df["pop_change_2010_2020"]>0
+changes_df["emp_increase"]=changes_df["pct_emp_change_2010_2021"]>0
+changes_df
+```
+
+
+```{python}
+changes_df.query("pop_increase == True & emp_increase == False")
+changes_df.query("pop_increase & ~(emp_increase)")
+```
+
+# Practice Q
+# Categorize counties by Foreign_Born Population
+
+```{python}
+Foreign_Born_Percentage_30= counties["Foreign_Born_Percentage"]>30 
+Foreign_Born_Percentage_30
+```
+
+
+```{python}
+Foreign_Born_Percentage = counties.query("(Foreign_Born_Percentage > 30) == True")
+Foreign_Born_Percentage
+```
+
+#copy on write warning
+
+```{python}
+pd.options.mode.copy_on_write 
+```

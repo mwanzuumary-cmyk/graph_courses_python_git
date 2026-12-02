@@ -1,0 +1,250 @@
+
+# imports
+
+
+```{python}
+import pandas as pd
+import numpy as np
+import vega_datasets as vd
+```
+
+# Basics of a function
+
+
+```{python}
+def pds_to_kg(pounds):
+    kg=pounds*0.4536
+    return kg
+```
+
+```{python}
+print (pds_to_kg(150))
+print(pds_to_kg(pounds=150))
+
+```
+
+
+```{python}
+pounds_df= pd.DataFrame({"pounds":[150,200,250]})
+pounds_df
+```
+
+
+```{python}
+pounds_df['kg']=pds_to_kg(pounds_df['pounds'])
+pounds_df
+```
+
+# Practice question
+Create a function called 'years_to_months' that transforms age in years to age in months
+Use it on the 'riots_df' dataframe imported below to create new column called 'age_months'
+
+```{python}
+riots_df=vd.data.la_riots()
+riots_df
+```
+
+
+```{python}
+def years_to_months(years):
+    months= years*12
+    return months
+```
+
+
+```{python}
+riots_df['age_months'] = years_to_months(riots_df['age'])
+riots_df
+```
+# Functions with multiple arguments
+
+```{python}
+def calc_calories(carb_grams, protein_grams, fat_grams):
+    result= (carb_grams*4)+ (protein_grams*4) + (fat_grams*9)
+    return result
+```
+
+
+
+
+```{python}
+calc_calories(carb_grams=50,protein_grams=25,fat_grams=15)
+```
+
+```{python}
+# Does not due to missing arguments
+# calc_calories(carb_grams=50,protein_grams=25)
+```
+
+
+```{python}
+# default arguments
+def calc_calories(carb_grams=0,protein_grams=0,fat_grams=0):
+    result= (carb_grams*4)+ (protein_grams*4) + (fat_grams*9)
+    return result
+```
+
+```{python}
+calc_calories(carb_grams=50)
+```
+
+
+```{python}
+food_df = pd.DataFrame({
+    "food": ["Apple", "Avocado"],
+    "carb":[25,10],
+    "protein":[0,1],
+    "fat":[0,14],
+})
+food_df
+```
+
+
+```{python}
+food_df['calories']=calc_calories(food_df["carb"],food_df["protein"],food_df["fat"])
+food_df
+```
+
+# Practice Q: BMI Function
+Create a faunction named 'calc_bmi'that calculates the Body Mass Index(BMI) for one or more individuals, then apply the function by running the code chunk further below.
+The formula for BMI is weight(kg) divided bu=y height(m)squared.
+
+
+```{python}
+def calc_bmi(weight, height):
+    bmi = weight / height**2
+    return bmi
+```
+
+```{python}
+bmi_df = pd.DataFrame({
+    'weight':[70,80,100], # in kg
+    'Height':[1.7,1.8,1.2]
+    # in meters
+})
+bmi_df['BMI']=calc_bmi(bmi_df['weight'],bmi_df['Height'])
+bmi_df
+```
+
+#Intro to cinditionals if, elif, else
+
+```{python}
+def class_num(num):
+    if num>0:
+        return "positive"
+    elif num<0:
+        return "negative"
+    elif num==0:
+        return "zero"
+    else:
+        return"invalid"   
+
+print(class_num(5))
+print(class_num(0))
+print(class_num(-5))
+print(class_num(np.nan))
+```
+
+```{python}
+import numpy as np
+```
+Using on a dataframe.
+
+```{python}
+num_df=pd.DataFrame({"num":[10,-5,0]})
+num_df
+```
+
+```{python}
+# this does not work
+# class_num(num_df['num'])
+```
+
+
+```{python}
+
+```
+
+```{python}
+class_num_vec=np.vectorize(class_num)
+```
+
+```{python}
+num_df['category']= class_num_vec(num_df['num'])
+num_df
+```
+## Grading example
+If the grade is 85 or above,the category is 'Excellent'.
+If the grade is between 60 and 84.9,the category is 'pass'
+If the grade is below 60, the category is 'fail'.
+If the grade is negative or invalid, return 'Invalid grade'
+
+
+```{python}
+def categorize_grade(grade):
+    if grade >= 85 :
+     return "Excellent"
+    elif grade >= 60 and   grade <85:
+        return "pass"
+    elif grade >= 0 and grade < 60:
+            return "Fail"
+    else:
+           return "Invalid grade"
+categorize_grade(-5)
+```
+
+
+```{python}
+categorize_grade_vec= np.vectorize(categorize_grade)
+```
+
+
+```{python}
+categorize_grade_vec([70,80,100])
+```
+
+#Practice Q: Age Categorization
+Write a function that categorizes age into different life stage as described earlier. Criteria to use:
+If the age is under 18, category is 'minor'
+If the age is greater than or equal to 18 and less than or equal to 65, the category is 'Senior'
+If the age is negative or invalid return 'Invalid age'
+Use it on the 'riots_df' Dataframe printed below to create a new column age called Age_Category
+
+
+```{python}
+def categorize_age(age):
+    if 0 <= age < 18:
+        return "minor"
+    elif 18 <= age <= 65:
+        return "Senior"
+    else:
+        return "Invalid age"
+```
+
+
+```{python}
+riots_df=vd.data.la_riots()
+riots_df
+```
+
+
+
+```{python}
+categorize_age_vec = np.vectorize(categorize_age)
+```
+
+
+```{python}
+riots_df["Age_Category"] = categorize_age_vec(riots_df["age"])
+
+riots_df
+```
+
+# other ways to  apply similar recoding on a data frame
+-apply()
+_np.select()
+-np.where()
+pd.cut()
+
+
+

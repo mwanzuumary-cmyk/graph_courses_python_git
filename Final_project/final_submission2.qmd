@@ -7,33 +7,35 @@ execute:
   warning: false
 ---
   
-## Imports
 ```{python}
 import pandas as pd
 import numpy as np
 import plotly.express as px
 ```
 
-## Data
+
 ```{python}
-#/ include:false
+#|include: false
 oop_df= pd.read_csv (r"C:\Users\USER\OneDrive\Documents\GitHub\graph_courses_python_git\datak\oop.csv")
-oop_df
 ```
 
 ```{python}
+#|include: false
 oop_df.columns
 ```
 
 ```{python}
+#|include: false
 oop_df.isnull()
 ```
 
 ```{python}
+#|include: false
 oop_df.isnull().sum(axis=1).sort_values(ascending=False).head(10)
 ```
 
 ```{python}
+#|include: false
 # Checking columns with missing data
 missing_by_country = oop_df.iloc[:, 1:].isnull().sum(axis=1)
 
@@ -47,16 +49,18 @@ missing_summary.sort_values(
     ascending=False
 ).head(10)
 ```
-
+ 
 ```{python}
+#Renaming of columns
 oop_df = oop_df.rename(columns={
     "geo": "country_code",
     "name": "country"
 })
 ```
 
-##  Kenya OOP trend analysis
+ Kenya OOP trend analysis in percentage per Year.
 ```{python}
+#|include: false
 kenya_oop = oop_df.query("country == 'Kenya'")
 kenya_oop
 ```
@@ -75,6 +79,8 @@ kenya_oop = oop_long.query("country == 'Kenya'")
 kenya_oop
 ```
 
+
+
 ```{python}
 fig = px.line(
     kenya_oop.sort_values("year"),
@@ -85,13 +91,14 @@ fig = px.line(
 fig.show()
 ```
 
-## Descriprion of the Kenya OOP
+
+
+Descriprion of the Kenya OOP
 The OOP in Kenya has been improving from 47% in 2000 to 24% in 2022.
 
-## Trend analysis for African Countries
 
 ```{python}
-#/include: false
+#|include: false
 ## List of African countries
 africa_codes = [
     "dza", "ago", "ben", "bwa", "bfa", "bdi",
@@ -108,13 +115,13 @@ africa_codes = [
 
 
 ```{python}
-#/include: false
+#|include: false
 africa_oop = oop_long.query("country_code in @africa_codes")
 africa_oop.head()
 ```
 
 ```{python}
-#/ include: false
+#|include: false
 africa_oop["country"].unique()
 ```
 
@@ -137,7 +144,7 @@ fig.show()
 ## Description
 Between 2000 and 2022, median out-of-pocket health expenditure across African countries declined from approximately 48% to 34% of total health expenditure, suggesting reduced reliance on direct household payments. However, substantial disparities persist across countries, while progress appears to have slowed since the mid-2010s.
 
-
+Aggregate oop datafor African countries per year
 ```{python}
 ## Agg data
 africa_summary = africa_oop.groupby("year")[
@@ -146,7 +153,6 @@ africa_summary = africa_oop.groupby("year")[
 africa_summary.round(2)
 ```
 
-## Map of Africa
 
 ```{python}
 px.choropleth(
@@ -160,7 +166,7 @@ px.choropleth(
 )
 ```
 
-## African Countries with the lowest OOP percentage and year
+ African Countries with the lowest OOP percentage and year
 
 ```{python}
 lowest_oop = africa_oop.sort_values("oop_percentage")
@@ -169,6 +175,28 @@ lowest_oop = lowest_oop.drop_duplicates(subset="year")
 
 lowest_oop[["year", "country", "oop_percentage"]].sort_values("year")
 ```
+
+```{python}
+lowest_oop_trend = africa_oop.query(
+    "country in ['Namibia', 'Botswana']"
+)
+px.line(
+    lowest_oop.sort_values("year"),
+    x="year",
+    y="oop_percentage",
+    color="country",
+    title="OOP Expenditure Trends: Namibia and Botswana",
+    labels={
+        "year": "Year",
+        "oop_percentage": "OOP Expenditure (%)"
+    }
+)
+```
+
+Description
+Namibia and Botswana recorded the lowest out-of-pocket health expenditure in Africa during the study period. Namibia led between 2000 and 2007, with expenditure declining from approximately 7.1% to 5.8%. Botswana subsequently recorded the lowest expenditure between 2008 and 2022, reaching a minimum of 3% in 2017 before fluctuating to 4.4% in 2022.
+
+
 
 
 ```{python}
@@ -189,7 +217,7 @@ px.choropleth(
     title="Global Out-of-Pocket Health Expenditure"
 )
 ```
-## Description
+ Description
 The map illustrates geographical disparities in out-of-pocket (OOP) health expenditure across the world. Countries in darker purple have lower OOP expenditure as a proportion of total health expenditure, while those in orange and yellow have higher proportions.
 
 Several countries in Africa and Asia exhibit relatively high OOP expenditure, indicating greater reliance on direct household payments to access healthcare. In contrast, countries in North America, Western Europe and Australia generally record lower OOP expenditure shares.
@@ -200,65 +228,63 @@ These disparities highlight differences in healthcare financing systems and sugg
 
 ## Government Health Spending per person international dollar
 
-## Importing data
+
 ```{python}
 #/ include: false
 import pandas as pd
 ghs_df = pd.read_csv(r"C:\Users\USER\OneDrive\Documents\GitHub\graph_courses_python_git\datak\ghsg_per_person_international_dollar.csv")
-ghs_df
+
 ```
 
 
 
 ```{python}
-#/ include:false
+#|include: false
 ghs_df = ghs_df.rename(columns={
     "geo": "country_code",
     "name": "country"
 })
-ghs_df.head()
 ```
 
 ```{python}
+#|include: false
 ghs_long = ghs_df.melt(
     id_vars=["country_code", "country"],
     var_name="year",
     value_name="government_spending"
 )
-ghs_long
 ```
 
 ```{python}
-#/ include: false
+#|include: false
 ghs_long["year"].unique()
 ```
 
 
 ```{python}
-#/ include: false
+#|include: false
 missing_ghs = ghs_long.query("government_spending.isna()")
 missing_ghs["country"].value_counts()
 ```
 
 ```{python}
-#/ include: false
+#|include: false
 missing_ghs["country"].value_counts()
 ```
 
-## Countries with consisted data for all the years
 
 ```{python}
-#/ include: false
+#|include: false
 missing_ghs["year"].value_counts().sort_index()
 ```
 
 ```{python}
+#|include: false
 #renamed df
 ghs_clean = ghs_long.query("government_spending.notna()")
 ghs_clean
 ```
 
-## Government Expenditure Across the countries
 
 ```{python}
 px.box(
@@ -273,7 +299,8 @@ px.box(
 
 
 
-## Statistics data
+
+Statistical data on Government Spending in  different countries
 
 ```{python}
 ghs_summary = ghs_clean.groupby("year")["government_spending"].describe()
@@ -291,15 +318,39 @@ px.box(
     labels={"government_spending": "Expenditure per Person (Int$)"}
 )
 ```
-
-## Description
+ Description
 The box plot shows a gradual increase in median government health expenditure per person between 1995 and 2010. Both the lower and upper quartiles generally increased, suggesting an overall upward shift in expenditure levels across countries.
 However, substantial disparities persisted throughout the period, with some countries spending considerably more per person than others.
 
 
-## Kenya Expenditure Trend
+
 
 ```{python}
+#|include: false
+africa_ghs = ghs_clean.query(
+    "country_code in @africa_codes"
+)
+africa_ghs
+```
+
+```{python}
+px.box(
+    africa_ghs.sort_values("year"),
+    x="year",
+    y="government_spending",
+    points="all",
+    hover_name="country",
+    title="Government Health Expenditure in Africa (1995–2010)"
+)
+```
+
+Description
+Government health expenditure per person across African countries generally increased between 1995 and 2010, as reflected by the gradual rise in median expenditure and the upper quartile. However, substantial disparities persisted and widened in absolute terms over the study period.
+
+Kenya  Government Health Expenditure Trend
+
+```{python}
+#|include: false
 kenya_ghs = ghs_clean.query("country == 'Kenya'")
 kenya_ghs
 ```
@@ -313,8 +364,18 @@ px.line(
 )
 ```
 
+
+Description
+Government health expenditure per person in Kenya generally increased between 1995 and 2010, rising from approximately Int$21 to Int$34.4, representing an increase of about 64%. Despite fluctuations in the earlier years, expenditure followed a predominantly upward trend from 2004, with a temporary decline in 2008. The highest expenditure was recorded in 2010, reflecting an overall increase in government health spending per person during the study perio
+
+
+
+
+
+
+
 ```{python}
-## percentage growth
+#percentage growth in  kenya
 kenya_ghs = kenya_ghs.sort_values("year").copy()
 kenya_ghs["percentage_growth"] = kenya_ghs["government_spending"].pct_change() * 100
 kenya_ghs.round(2)
@@ -330,6 +391,15 @@ px.bar(
 )
 ```
 
+Description
+Annual growth in government health expenditure per person in Kenya fluctuated considerably between 1995 and 2010. The highest growth was recorded in 2000 at approximately 30%, followed by 1998 (27%) and 2009 (24%). The largest decline occurred in 1999 at approximately 15%. Between 2005 and 2007, expenditure experienced relatively consistent positive growth of 8–9% annually, before declining in 2008 and recovering sharply in 2009.
+
+
+
+
+
+
+
 ```{python}
 def growth_category(growth):
     if pd.isna(growth):
@@ -343,12 +413,13 @@ def growth_category(growth):
 ```
 
 ```{python}
-#/ include: false
+#| include: false
 kenya_ghs["growth_category"] = kenya_ghs["percentage_growth"].apply(growth_category)
 ```
-## Merging of data sets
+Comparison of OOP and Government Health Expenditure
 
 ```{python}
+#| include: false
 health_financing = pd.merge(
     oop_long,
     ghs_clean,
@@ -357,7 +428,6 @@ health_financing = pd.merge(
 )
 health_financing
 ```
-## Relationship between GHS and OOP
 
 ```{python}
 fig = px.scatter(
@@ -377,5 +447,5 @@ fig.show()
 ```
 
 
-## Description
+Description
 The scatter plot shows a clear negative relationship between government health expenditure per person and out-of-pocket health expenditure in 2000. Countries with lower government health spending generally recorded higher out-of-pocket expenditure, with several exceeding 60% of total health expenditure. Conversely, countries spending above Int$1,000 per person generally recorded out-of-pocket expenditure below 30%.This suggests that higher government investment in healthcare is associated with reduced reliance on direct household payments, potentially contributing to improved financial protection.

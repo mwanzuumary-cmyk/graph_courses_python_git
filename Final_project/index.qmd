@@ -1,7 +1,12 @@
+
 ---
-title: "Out Of Pocket Payments and Government Health Expenditure"
+title: "Health Financing: Out-of-Pocket Payments and Government Health Expenditure"
 author: Mary Mbiti
-format: html
+format:
+  dashboard:
+    scrolling: true
+    theme: cosmo
+jupyter: python3
 execute:
   echo: false
   warning: false
@@ -58,7 +63,7 @@ oop_df = oop_df.rename(columns={
 })
 ```
 
- Kenya OOP trend analysis in percentage per Year.
+# Out-of-Pocket Expenditure For Kenya.
 ```{python}
 #|include: false
 kenya_oop = oop_df.query("country == 'Kenya'")
@@ -79,7 +84,7 @@ kenya_oop = oop_long.query("country == 'Kenya'")
 kenya_oop
 ```
 
-
+# Trends for out of pocket for Kenya over the Years
 
 ```{python}
 fig = px.line(
@@ -125,6 +130,9 @@ africa_oop.head()
 africa_oop["country"].unique()
 ```
 
+
+# Distribution of OOP Health Expenditure in Africa 2000–2022
+
 ```{python}
 fig = px.box(
     africa_oop.sort_values("year"),
@@ -144,7 +152,7 @@ fig.show()
 ## Description
 Between 2000 and 2022, median out-of-pocket health expenditure across African countries declined from approximately 48% to 34% of total health expenditure, suggesting reduced reliance on direct household payments. However, substantial disparities persist across countries, while progress appears to have slowed since the mid-2010s.
 
-Aggregate oop datafor African countries per year
+# Aggregate oop datafor African countries per year
 ```{python}
 ## Agg data
 africa_summary = africa_oop.groupby("year")[
@@ -152,6 +160,9 @@ africa_summary = africa_oop.groupby("year")[
 ].agg(["count", "mean", "median", "min", "max"])
 africa_summary.round(2)
 ```
+
+
+# Out-of-Pocket Health Expenditure in Africa
 
 
 ```{python}
@@ -166,7 +177,7 @@ px.choropleth(
 )
 ```
 
- African Countries with the lowest OOP percentage and year
+ # African Countries with the lowest OOP percentage and year
 
 ```{python}
 lowest_oop = africa_oop.sort_values("oop_percentage")
@@ -176,10 +187,14 @@ lowest_oop = lowest_oop.drop_duplicates(subset="year")
 lowest_oop[["year", "country", "oop_percentage"]].sort_values("year")
 ```
 
+
+# #  Trend African Countries with the lowest OOP percentage and year
+
 ```{python}
 lowest_oop_trend = africa_oop.query(
     "country in ['Namibia', 'Botswana']"
 )
+
 px.line(
     lowest_oop.sort_values("year"),
     x="year",
@@ -205,7 +220,7 @@ lowest_oop_table = lowest_oop[["year", "country", "oop_percentage"]]
 lowest_oop_table
 ```
 
-## World Map on OOP
+# World Map on OOP
 
 ```{python}
 px.choropleth(
@@ -226,7 +241,7 @@ These disparities highlight differences in healthcare financing systems and sugg
 
 
 
-## Government Health Spending per person international dollar
+# Government Health Spending per person international dollar
 
 
 ```{python}
@@ -286,6 +301,9 @@ ghs_clean
 ```
 
 
+# Government Health Expenditure Trends Across Countries
+
+
 ```{python}
 px.box(
     ghs_clean,
@@ -301,6 +319,9 @@ px.box(
 
 
 Statistical data on Government Spending in  different countries
+
+
+# Summary of government_spending
 
 ```{python}
 ghs_summary = ghs_clean.groupby("year")["government_spending"].describe()
@@ -333,6 +354,10 @@ africa_ghs = ghs_clean.query(
 africa_ghs
 ```
 
+# Summary of Government spending in Health Expenditure
+
+
+
 ```{python}
 px.box(
     africa_ghs.sort_values("year"),
@@ -347,7 +372,7 @@ px.box(
 Description
 Government health expenditure per person across African countries generally increased between 1995 and 2010, as reflected by the gradual rise in median expenditure and the upper quartile. However, substantial disparities persisted and widened in absolute terms over the study period.
 
-Kenya  Government Health Expenditure Trend
+# Kenya  Government Health Expenditure Trend
 
 ```{python}
 #|include: false
@@ -381,7 +406,7 @@ kenya_ghs["percentage_growth"] = kenya_ghs["government_spending"].pct_change() *
 kenya_ghs.round(2)
 ```
 
-
+# Percentage of GHE in Kenya
 ```{python}
 px.bar(
     kenya_ghs,
@@ -416,7 +441,7 @@ def growth_category(growth):
 #| include: false
 kenya_ghs["growth_category"] = kenya_ghs["percentage_growth"].apply(growth_category)
 ```
-Comparison of OOP and Government Health Expenditure
+# Comparison of OOP and Government Health Expenditure
 
 ```{python}
 #| include: false
@@ -428,6 +453,8 @@ health_financing = pd.merge(
 )
 health_financing
 ```
+
+#  Relationship Between Government Health Spending and Out-of-Pocket Expenditure
 
 ```{python}
 fig = px.scatter(

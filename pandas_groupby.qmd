@@ -1,0 +1,33 @@
+
+
+## Imports
+```{python}
+import pandas as pd
+import numpy as np
+```
+
+## Data
+```{python}
+yao = pd.read_csv("datak/yaounde_mini.csv")
+yao
+```
+# Introduction agg
+
+```{python}
+## Classical
+yao["age"].mean()
+```
+
+```{python}
+## agg
+yao.agg(mean_age=("age", "mean")) #tuple
+```
+
+Syntax:
+df.agg(summary_name=("column_to_summarize", "summary function"))
+
+
+
+```{python}
+
+```

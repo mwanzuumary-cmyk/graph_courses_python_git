@@ -61,11 +61,11 @@ yao_pregnant
 
 
 ```{python}
-yao.query("sex == 'Male'") #equal to 
+yao.query("sex == 'Male'")  # equal to
 yao.query("sex !='Male'")
-yao.query("age >= 7")# Not equal to
-yao.query("age < 7 ").shape[0] #less than
-yao.query("age <= 7 ") # less than or equal to
+yao.query("age >= 7")  # Not equal to
+yao.query("age < 7 ").shape[0]  # less than
+yao.query("age <= 7 ")  # less than or equal to
 
 # isin
 yao.query("neighborhood .isin(['Briqueterie', 'Carriere' ])")

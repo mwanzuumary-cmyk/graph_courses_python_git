@@ -1,0 +1,26 @@
+
+
+# Imports
+```{python}
+from openai import OpenAI
+import pandas as pd
+import numpy as np
+from local_settings import OPENAI_KEY
+```
+
+# Setting up the OpenAI Client
+
+
+```{python}
+client = OpenAI(api_key=OPENAI_KEY )
+```
+
+# Making our first call
+
+```{python}
+response = client.chat.completions.create(
+    model="gpt-6-luna",
+    messages=" Write a haiku about AI"
+)
+```
+## Defining a llm chat

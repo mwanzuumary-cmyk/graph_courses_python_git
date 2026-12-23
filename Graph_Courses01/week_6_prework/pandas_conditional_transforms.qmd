@@ -1,0 +1,209 @@
+
+## Imports
+
+```{python}
+import pandas as pd
+import numpy as np
+import vega_datasets as vd
+import plotly as px
+```
+
+## intro to replace
+
+
+```{python}
+tips=px.data.tips()
+tips['day']. value_counts()
+```
+
+
+```{python}
+day_mapping ={
+    "Sun":"Sunday",
+    "Sat":"Saturday",
+    "Thur":"Thursday",
+    "Fri":"Friday"
+}
+tips['day']=tips['day'].replace(day_mapping)
+tips
+```
+
+## Practice Q: Abbreviate sex
+Using the 'tips' dataset, replace the values in the 'sex' column to abbreviate gender: Replace'Male' with 'M', and 'Female' with 'F'.
+Assign the result to a new column called 'sex_abbr' and display the first few rows.
+
+
+```{python}
+sex_abbr={"Male":"M",
+          "Female":"F"
+}
+tips['sex']=tips['sex'].replace(sex_abbr)
+tips
+```
+
+# Handling Missing values with replace
+
+```{python}
+movies=vd.data.movies()
+movies.to_csv("movies_csv.csv")
+```
+
+```{python}
+movies= vd.data.movies()
+movies['Creative_Type'].value_counts(dropna=False)
+```
+
+```{python}
+movies['Creative_Type']=movies['Creative_Type']. replace({None:"Unknown/Unclear"})
+movies['Creative_Type'].value_counts(dropna=False)
+```
+
+```{python}
+# Replacing Nan values with a number
+movies['US_DVD_Sales'].tail(10)
+movies['US_DVD_Sales'].replace({np.nan:0})
+```
+
+```{python}
+movies['US_DVD_Sales'] = movies['US_DVD_Sales'].replace({np.nan: 0})
+movies['US_DVD_Sales'].tail(10)
+```
+
+# Practice Q : Standardize MPAA Ratings
+In the movies 'dataset', the 'MPAA_Rating' column contains movie ratings. Some entries are 'None' or '"Not Rated'". Replace both 'None 'and '"Not Rated"' with '"Unrated"'.
+Then, Use 'value_counts()'to see how many movies are unrated. There should be 699 movies in this category
+
+
+```{python}
+movies['MPAA_Rating'].value_counts()
+```
+
+```{python}
+movies['MPAA_Rating']=movies['MPAA_Rating'].replace({
+    "Not Rated": "Unrated",
+    "Missing value": "Unrated"
+})
+movies
+movies['MPAA_Rating'].value_counts()['Unrated']
+
+```
+
+
+
+```{python}
+movies['MPAA_Rating'] = movies['MPAA_Rating'].replace({
+    'None': 'Unrated',
+    'Not Rated': 'Unrated'
+}).fillna('Unrated')
+movies['MPAA_Rating'].value_counts()
+```
+
+## Categorizing Numeric Data with Custom Functions
+
+
+```{python}
+def categ_gross(gross):
+    if gross < 10000000:
+        return "Low Grossing"
+    elif gross < 50000000:
+        return "Medium Grossing"
+    else:
+        return "High Grossing"
+categ_gross_vec = np.vectorize(categ_gross)
+categ_gross_vec([ 500,10000])
+```
+
+
+```{python}
+movies['gross_category'] = categ_gross_vec(movies['US_Gross'])
+movies['gross_category']
+```
+
+## Complex Transformations with Custom Functions
+
+-For Super Hero movies,if the US gross and worldwide gross are the same(indicating sales were only in the US),the movie is flagged as a **Us action movies**.
+-For super Hero movies, if the worldwide gross is greater than the US gross, is flagged as a**global action movies**.
+-For all other movies, we leave blank.
+
+
+```{python}
+def flag_movie(movie_type, us,worldwide) :
+    if movie_type == "Super Hero" and us == worldwide:
+     return "US action movie"
+    elif movie_type == "Super Hero" and worldwide > us:
+     return "Global action movie"
+    else:
+        return None
+flag_movie_vec=np.vectorize(flag_movie)
+```
+
+
+```{python}
+flag_movie(movie_type="Super Hero", us=100, worldwide=100)
+flag_movie(movie_type="Super Hero", us=100, worldwide=200)
+```
+
+```{python}
+movies["Action_Flag"]= flag_movie_vec(
+    movie_type=movies["Creative_Type"],
+    us=movies["US_Gross"],
+    worldwide=movies["Worldwide_Gross"]
+)
+movies["Action_Flag"].value_counts()
+```
+
+
+## Practice: Flag Movies Based on Ratings
+
+
+In the movies dataset,flag movies as ** Critic_friendly** or **Commercial** based on their Rotten Tomatoes and IMDB ratings.
+- If the Rotten Tomatoes rating is above 70% and the IMBD rating is below 7, the movie is flagged as ** Critic_friendly**.
+- If the Rotten Tomatoes rating is below 50% and the IMBD rating is above 7, the movie is flagged as **Commercial**.
+-Otherwise, the movie is categorized as ** other**.
+-Count how many movies are **Critic-friendly**, **Commercial**. There should be 13 critic-friendly movies and 33 commercial movies. Do you recognize any of them?
+
+
+
+```{python}
+movies['IMDB_Rating'].value_counts()
+```
+
+```{python}
+movies['Rotten_Tomatoes_Rating'].value_counts()
+```
+
+
+```{python}
+def flag_movie(rotten_tomatoes, IMBD):
+    if rotten_tomatoes > 70 and IMBD < 5:
+        return "Critic_friendly"
+    elif rotten_tomatoes < 50 and IMBD> 7:
+        return "Commercial"
+    else:
+        return "other"
+    flag_movie.value_counts()
+```
+
+
+```{python}
+flag_movie = [
+    (movies["Rotten_Tomatoes_Rating"] > 70) & (movies["IMDB_Rating"] <5),
+    (movies["Rotten_Tomatoes_Rating"] < 50) & (movies["IMDB_Rating"] > 7)
+]
+```
+
+
+```{python}
+import numpy as np
+conditions = [
+    (movies["Rotten_Tomatoes_Rating"] > 70) & (movies["IMDB_Rating"] < 5),
+    (movies["Rotten_Tomatoes_Rating"] < 50) & (movies["IMDB_Rating"] > 7)
+]
+choices = ["Critic_friendly", "Commercial"]
+
+movies["Rating_Category"] = np.select(conditions, choices, default="other")
+```
+
+```{python}
+movies["Rating_Category"].value_counts()
+```
